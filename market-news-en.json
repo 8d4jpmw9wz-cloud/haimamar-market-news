@@ -1,164 +1,145 @@
 [
   {
-    "id": "2026-11-28",
-    "date": "2026-11-28",
+    "id": "2026-11-30",
+    "date": "2026-11-30",
     "sources": [
       {
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
-        "title": "Portfolio Terminal"
+        "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+        "title": "OPEC — ministerial statement, Nov 29"
       },
       {
-        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
-        "title": "Reuters — equities"
+        "url": "https://www.opec.org/pr-detail/623-29-november-2026.html",
+        "title": "OPEC — seven-country statement, Nov 29"
       },
       {
-        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-        "title": "BEA — GDP"
+        "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+        "title": "Reuters — Black Friday"
       },
       {
-        "url": "https://www.ici.org/research/stats/combined_flows",
-        "title": "ICI — fund flows"
+        "url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+        "title": "Digital Commerce 360 — Adobe data"
       },
       {
-        "url": "https://www.ici.org/research/stats/mmf",
-        "title": "ICI — money market funds"
+        "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+        "title": "CMSWire — AI referrals"
       },
       {
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-        "title": "US Treasury"
-      },
-      {
-        "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
-        "title": "Reuters — oil"
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+        "title": "Reuters — Asian markets, Nov 30"
       }
     ],
-    "title": "The rally broadens, but capital is still expensive",
+    "title": "Demand is strong, but delivery is expensive: the hidden margin test",
     "summary": {
-      "changed": "Broad Black Friday recovery, with chips outperforming Nvidia.",
-      "missed": "Fund issuance and price gains measure different things.",
-      "watch": "Oil supply, yields and normal-volume trading."
+      "changed": "OPEC+ deferred quotas; online holiday sales beat forecasts.",
+      "missed": "Delivered costs and incremental profit matter more than headline volumes.",
+      "watch": "Cyber Monday, Nvidia, payrolls and yields."
     },
     "sections": [
       {
-        "heading": "Broad rebound, not a return to the peak",
+        "heading": "Oil: a deferred decision, persistent transport costs",
         "paragraphs": [
-          "At the November 27 close, Portfolio Terminal and Reuters show a post-Thanksgiving rebound. S&P 500: 7,297.49 (+1.60% daily, +5.60% weekly, +7.12% trailing year); Nasdaq Composite: 24,129.50 (+2.31% daily, +6.68% weekly, +3.94% trailing year); Dow Jones: 50,774.94 (+1.18% daily, +5.46% weekly, +7.06% trailing year); Russell 2000: 2,750.30 (+1.71% daily, +6.53% weekly, +10.63% trailing year). The S&P remains 6.67% below its October 6 peak. Reuters calls this its strongest week since April 2025. The shortened session limits conclusions about persistence."
+          "In its November 29 statement, OPEC+ deferred a decision on future production levels until June 6, 2027 or earlier. Seven members separately reported shipping and insurance costs exceeding one-third of commodity value. This is the group's assessment, not an independent estimate for every route. Quotas are not delivered barrels: elevated delivery costs can sustain inflation even without an output change. For tanker companies, freight rates, distances and insurance matter more than crude prices alone."
         ]
       },
       {
-        "heading": "Chips rise without Nvidia leadership",
+        "heading": "Consumers: a positive surprise, not necessarily profits",
         "paragraphs": [
-          "Reuters reports Micron up 7.6%, Marvell 7.3% and Sandisk nearly 16%, against only 0.8% for Nvidia. Portfolio Terminal reports consumer discretionary up 1.99%, technology 1.86% and health care 0.17%. Interpretation: the rebound is not dependent on one stock, but does not establish improved orders or cash flow."
+          "Adobe data reported by Reuters and Digital Commerce 360 put Black Friday online sales at $13.1 billion, up 11.1% year on year, versus a $12.9 billion forecast. The $200 million beat is about 1.55%. Cyber Monday is forecast at $15.1 billion, up 6.2% annually; no actual result yet. Sales are nominal. For AMZN, WMT and SHOP, distinguish transaction volume, recognized revenue, shipping costs and discounts."
         ]
       },
       {
-        "heading": "Macro and bonds do not confirm the rally",
+        "heading": "AI: commercial value versus capital costs",
         "paragraphs": [
-          "BEA's November 25 second estimate puts Q3 annualized real GDP growth at 4.3%, versus 3.4% initially and 2.2% in Q2. This is a revision surprise, not a consensus comparison. The US Treasury reports a 4.94% ten-year yield on November 27. Reuters notes expectations of a December rate increase. Growth supports earnings, but a high discount rate can constrain multiples."
+          "CMSWire, citing Adobe, reports that AI-referred traffic's conversion advantage increased from 38% on Black Friday 2025 to 68% this year, a 30-percentage-point difference. This does not establish causality: AI referrals may select shoppers already intent on buying. Better conversion also does not establish adequate returns on data-center investments. The test is incremental profit after computing, marketing and financing costs."
         ]
       },
       {
-        "heading": "Flows: ETFs versus mutual funds",
+        "heading": "Markets and rates: the week's test",
         "paragraphs": [
-          "ICI's November 25 estimates for the week ended November 18 show $76.73 billion ETF net issuance against $29.01 billion long-term mutual fund outflows, a combined $47.72 billion inflow. Money market assets reached $7.98 trillion on November 24. These aggregates cover different periods and do not establish that this money funded Friday's rally."
+          "Reuters reported an early Monday rebound in Asia, with attention on Nvidia and Friday's US employment report. There is no new US cash-session close yet. Market pricing points toward a December rate increase, not a policy decision. Strong consumption alongside elevated energy costs may constrain multiple expansion. Quotes from later updates must not be represented as available this morning."
         ]
       },
       {
-        "heading": "Oil, dollar and commodity funds",
+        "heading": "Reference point from the previous brief",
         "paragraphs": [
-          "Reuters: Brent settled at $95.44 a barrel (down 1.2% daily, up about 3% weekly); WTI at $83.08 (down 0.7% daily). Portfolio Terminal: DXY 104.02 (+0.34%), GLD $334.40 (+2.12%), USO $137.50 (−1.71%), IBIT $33.86 (−0.62%). Fund prices are not spot prices or flows. Oil supply risk could complicate disinflation."
+          "At the November 27 close, the previous repository brief reported S&P 500 at 7,297.49 (+1.60% daily, +7.12% trailing year), Nasdaq at 24,129.50 (+2.31%, +3.94% respectively), and a 4.94% ten-year Treasury yield. ICI's estimate for the week ended November 18 was a combined $47.72 billion inflow into long-term funds and ETFs. These are historical figures carried from the previous brief, not independently reverified in this run; they do not establish today's flows. Current FX, oil, gold and fund quotes were not verified at the cutoff."
         ]
       }
     ],
-    "market_map": "Friday November 27 closes; no live Saturday US quotes.",
+    "market_map": "Nov 30 morning; no new US cash close.",
     "catalysts": [
-      "November 29: expected OPEC+ meeting (Reuters)",
-      "November 30: normal trading resumes",
-      "December 23: next GDP estimate (BEA)"
+      "Nov 30: Cyber Monday and normal US trading",
+      "Dec 4: US employment report",
+      "Dec 9: Fed decision",
+      "Jun 6, 2027: OPEC+ meeting, potentially earlier"
     ],
-    "contrarian": "Bull case: earnings and broad participation justify recovery. Bear case: holiday liquidity and short covering exaggerate gains while financing costs remain high. No verified positioning data establish short covering.",
-    "bottom_line": "Watch cash flow and capital costs rather than extrapolating a single session.",
-    "disclaimer": "No verified current consensus, individual fund flows or company-order changes; no investment recommendation.",
+    "contrarian": "Bull: demand and AI efficiency offset logistics costs. Bear: discounts, shipping and expensive capital absorb revenue gains. Test against gross margins, cash conversion and yields rather than sales alone.",
+    "bottom_line": "Separate growth in activity from growth in economic profit.",
+    "disclaimer": "No independently verified fresh asset prices or fund flows at cutoff; no investment recommendation.",
     "visuals": {
       "cards": [
         {
-          "label": "S&P 500",
-          "value": "7,297.49",
-          "change": "+1.60%",
-          "asof": "Nov 27, 2026 · close"
+          "label": "Black Friday online sales",
+          "value": "$13.1B",
+          "change": "+11.1% YoY",
+          "asof": "27.11.2026"
         },
         {
-          "label": "Nasdaq Composite",
-          "value": "24,129.50",
-          "change": "+2.31%",
-          "asof": "Nov 27, 2026 · close"
+          "label": "Black Friday forecast",
+          "value": "$12.9B",
+          "asof": "Pre-event forecast"
         },
         {
-          "label": "Dow Jones",
-          "value": "50,774.94",
-          "change": "+1.18%",
-          "asof": "Nov 27, 2026 · close"
+          "label": "Cyber Monday forecast",
+          "value": "$15.1B",
+          "change": "+6.2% YoY",
+          "asof": "30.11.2026",
+          "note": "Forecast, not actual"
         },
         {
-          "label": "Russell 2000",
-          "value": "2,750.30",
-          "change": "+1.71%",
-          "asof": "Nov 27, 2026 · close"
+          "label": "AI referral conversion advantage",
+          "value": "+68%",
+          "asof": "27.11.2026"
         }
       ],
       "charts": [
         {
-          "title": "Weekly index returns",
-          "unit": "%",
-          "asof": "Nov 27, 2026 · close",
-          "source_url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+          "title": "Black Friday online sales: forecast versus actual",
+          "unit": "USD billions",
+          "asof": "27.11.2026",
+          "source_url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
           "items": [
             {
-              "label": "S&P 500",
-              "value": 5.6,
-              "display": "+5.60%"
+              "label": "Forecast",
+              "value": 12.9,
+              "display": "$12.9B"
             },
             {
-              "label": "Nasdaq Composite",
-              "value": 6.68,
-              "display": "+6.68%"
-            },
-            {
-              "label": "Dow Jones",
-              "value": 5.46,
-              "display": "+5.46%"
-            },
-            {
-              "label": "Russell 2000",
-              "value": 6.53,
-              "display": "+6.53%"
+              "label": "Actual",
+              "value": 13.1,
+              "display": "$13.1B"
             }
           ],
-          "note": "Price returns, previous Friday to Friday."
+          "note": "Nominal online sales, Adobe data."
         },
         {
-          "title": "Estimated fund flows, week ended Nov 18",
-          "unit": "USD billions",
-          "asof": "Published Nov 25",
-          "source_url": "https://www.ici.org/research/stats/combined_flows",
+          "title": "AI referral conversion advantage",
+          "unit": "%",
+          "asof": "27.11.2026",
+          "source_url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
           "items": [
             {
-              "label": "ETF",
-              "value": 76.73,
-              "display": "+76.73"
+              "label": "2025",
+              "value": 38,
+              "display": "+38%"
             },
             {
-              "label": "Mutual funds",
-              "value": -29.01,
-              "display": "−29.01"
-            },
-            {
-              "label": "Combined",
-              "value": 47.72,
-              "display": "+47.72"
+              "label": "2026",
+              "value": 68,
+              "display": "+68%"
             }
           ],
-          "note": "ICI estimates, not Friday flows."
+          "note": "Relative to non-AI traffic; not causal."
         }
       ]
     }

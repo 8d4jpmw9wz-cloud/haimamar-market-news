@@ -1,5 +1,169 @@
 [
   {
+    "id": "2026-11-28",
+    "date": "2026-11-28",
+    "sources": [
+      {
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+        "title": "Portfolio Terminal"
+      },
+      {
+        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+        "title": "Reuters — equities"
+      },
+      {
+        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+        "title": "BEA — GDP"
+      },
+      {
+        "url": "https://www.ici.org/research/stats/combined_flows",
+        "title": "ICI — fund flows"
+      },
+      {
+        "url": "https://www.ici.org/research/stats/mmf",
+        "title": "ICI — money market funds"
+      },
+      {
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "title": "US Treasury"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
+        "title": "Reuters — oil"
+      }
+    ],
+    "title": "הראלי מתרחב, אבל הכסף עדיין יקר",
+    "summary": {
+      "changed": "התאוששות רחבה ביום שישי, שבבים עוקפים את Nvidia.",
+      "missed": "הנפקות קרנות ועליות מחירים אינן אותו מדד.",
+      "watch": "אספקת נפט, תשואות ומסחר במחזור רגיל."
+    },
+    "sections": [
+      {
+        "heading": "ראלי רחב, אבל לא חזרה לשיא",
+        "paragraphs": [
+          "בסגירת 27.11, לפי Portfolio Terminal ו-Reuters, המדדים התאוששו לאחר חג ההודיה. S&P 500: 7,297.49 (+1.60% יומי, +5.60% שבועי, +7.12% ל-12 חודשים); Nasdaq Composite: 24,129.50 (+2.31% יומי, +6.68% שבועי, +3.94% ל-12 חודשים); Dow Jones: 50,774.94 (+1.18% יומי, +5.46% שבועי, +7.06% ל-12 חודשים); Russell 2000: 2,750.30 (+1.71% יומי, +6.53% שבועי, +10.63% ל-12 חודשים). ה-S&P עדיין נמוך 6.67% משיא 6.10. השבוע היה הטוב ביותר שלו מאז אפריל 2025 לפי Reuters. המסחר המקוצר מגביל את היכולת להסיק על המשך המגמה."
+        ]
+      },
+      {
+        "heading": "השבבים עולים בלי הובלה של Nvidia",
+        "paragraphs": [
+          "Reuters דיווחה על עלייה של 7.6% ב-Micron, 7.3% ב-Marvell וכמעט 16% ב-Sandisk, לעומת 0.8% בלבד ב-Nvidia. לפי Portfolio Terminal, צריכה מחזורית עלתה 1.99% וטכנולוגיה 1.86%, לעומת בריאות 0.17%. הפרשנות: התאוששות שאינה תלויה רק במניה אחת, אך אין בכך הוכחה לשיפור בהזמנות או בתזרים."
+        ]
+      },
+      {
+        "heading": "המאקרו והאג״ח אינם נותנים אישור לראלי",
+        "paragraphs": [
+          "BEA פרסמה ב-25.11 אומדן שני לצמיחת תוצר רבעון שלישי: 4.3% בקצב שנתי, לעומת אומדן ראשון 3.4% ורבעון קודם 2.2%. זו הפתעה מול האומדן הקודם, לא קונצנזוס. משרד האוצר האמריקאי מציג תשואה ל-10 שנים 4.94% ב-27.11. Reuters מציינת ציפייה להעלאת ריבית בדצמבר. צמיחה תומכת ברווחים אך עלות היוון גבוהה עלולה להגביל מכפילים."
+        ]
+      },
+      {
+        "heading": "זרימות הון: קרנות סל מול קרנות נאמנות",
+        "paragraphs": [
+          "ICI פרסם ב-25.11 אומדנים לשבוע שהסתיים ב-18.11: הנפקות נטו של ETF בסך 76.73 מיליארד דולר מול פדיונות נטו של 29.01 מיליארד בקרנות נאמנות ארוכות טווח; יחד 47.72 מיליארד כניסה. נכסי קרנות כספיות הגיעו ל-7.98 טריליון דולר ב-24.11. אין להסיק שהכסף הזה מימן את ראלי שישי: תקופות המדידה שונות והנתונים מצרפיים."
+        ]
+      },
+      {
+        "heading": "נפט, דולר וקרנות סחורות",
+        "paragraphs": [
+          "Reuters: Brent נסגר ב-95.44 דולר לחבית (ירידה 1.2% ביום, עלייה כ-3% בשבוע); WTI ב-83.08 דולר (ירידה 0.7% ביום). Portfolio Terminal: DXY 104.02 (+0.34%), GLD 334.40 דולר (+2.12%), USO 137.50 דולר (−1.71%), IBIT 33.86 דולר (−0.62%). אלה מחירי קרנות ולא מחירי ספוט או זרימות. סיכון אספקת הנפט עשוי להקשות על ירידת האינפלציה."
+        ]
+      }
+    ],
+    "market_map": "סגירות שישי 27.11; אין מסחר רגיל בארה״ב בשבת.",
+    "catalysts": [
+      "29.11: פגישת OPEC+ צפויה לפי Reuters",
+      "30.11: חזרה למסחר רגיל",
+      "23.12: אומדן תוצר הבא לפי BEA"
+    ],
+    "contrarian": "שורי: רווחים ורוחב השוק מצדיקים התאוששות. דובי: נזילות החג וסגירת שורטים עשויות להעצים עליות בזמן שהמימון יקר. אין נתוני פוזיציות מאומתים המוכיחים סגירת שורטים.",
+    "bottom_line": "יש לבחון תזרים ועלות הון ולא להשליך מיום מסחר יחיד.",
+    "disclaimer": "לא אומתו קונצנזוס עדכני, זרימות לקרנות בודדות או שינוי בהזמנות חברות; אין המלצת השקעות.",
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,297.49",
+          "change": "+1.60%",
+          "asof": "27.11.2026 · סגירה"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "24,129.50",
+          "change": "+2.31%",
+          "asof": "27.11.2026 · סגירה"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,774.94",
+          "change": "+1.18%",
+          "asof": "27.11.2026 · סגירה"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,750.30",
+          "change": "+1.71%",
+          "asof": "27.11.2026 · סגירה"
+        }
+      ],
+      "charts": [
+        {
+          "title": "תשואה שבועית במדדים",
+          "unit": "%",
+          "asof": "27.11.2026 · סגירה",
+          "source_url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": 5.6,
+              "display": "+5.60%"
+            },
+            {
+              "label": "Nasdaq Composite",
+              "value": 6.68,
+              "display": "+6.68%"
+            },
+            {
+              "label": "Dow Jones",
+              "value": 5.46,
+              "display": "+5.46%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 6.53,
+              "display": "+6.53%"
+            }
+          ],
+          "note": "תשואת מחיר מסגירת שישי הקודם."
+        },
+        {
+          "title": "אומדן זרימות קרנות, שבוע עד 18.11",
+          "unit": "מיליארד דולר",
+          "asof": "פורסם 25.11",
+          "source_url": "https://www.ici.org/research/stats/combined_flows",
+          "items": [
+            {
+              "label": "ETF",
+              "value": 76.73,
+              "display": "+76.73"
+            },
+            {
+              "label": "קרנות נאמנות",
+              "value": -29.01,
+              "display": "−29.01"
+            },
+            {
+              "label": "משולב",
+              "value": 47.72,
+              "display": "+47.72"
+            }
+          ],
+          "note": "אומדני ICI, לא זרימות יום שישי."
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-11-24",
     "date": "2026-11-24",
     "sources": [

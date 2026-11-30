@@ -1,5 +1,169 @@
 [
   {
+    "id": "2026-11-28",
+    "date": "2026-11-28",
+    "sources": [
+      {
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+        "title": "Portfolio Terminal"
+      },
+      {
+        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+        "title": "Reuters — equities"
+      },
+      {
+        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+        "title": "BEA — GDP"
+      },
+      {
+        "url": "https://www.ici.org/research/stats/combined_flows",
+        "title": "ICI — fund flows"
+      },
+      {
+        "url": "https://www.ici.org/research/stats/mmf",
+        "title": "ICI — money market funds"
+      },
+      {
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "title": "US Treasury"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
+        "title": "Reuters — oil"
+      }
+    ],
+    "title": "The rally broadens, but capital is still expensive",
+    "summary": {
+      "changed": "Broad Black Friday recovery, with chips outperforming Nvidia.",
+      "missed": "Fund issuance and price gains measure different things.",
+      "watch": "Oil supply, yields and normal-volume trading."
+    },
+    "sections": [
+      {
+        "heading": "Broad rebound, not a return to the peak",
+        "paragraphs": [
+          "At the November 27 close, Portfolio Terminal and Reuters show a post-Thanksgiving rebound. S&P 500: 7,297.49 (+1.60% daily, +5.60% weekly, +7.12% trailing year); Nasdaq Composite: 24,129.50 (+2.31% daily, +6.68% weekly, +3.94% trailing year); Dow Jones: 50,774.94 (+1.18% daily, +5.46% weekly, +7.06% trailing year); Russell 2000: 2,750.30 (+1.71% daily, +6.53% weekly, +10.63% trailing year). The S&P remains 6.67% below its October 6 peak. Reuters calls this its strongest week since April 2025. The shortened session limits conclusions about persistence."
+        ]
+      },
+      {
+        "heading": "Chips rise without Nvidia leadership",
+        "paragraphs": [
+          "Reuters reports Micron up 7.6%, Marvell 7.3% and Sandisk nearly 16%, against only 0.8% for Nvidia. Portfolio Terminal reports consumer discretionary up 1.99%, technology 1.86% and health care 0.17%. Interpretation: the rebound is not dependent on one stock, but does not establish improved orders or cash flow."
+        ]
+      },
+      {
+        "heading": "Macro and bonds do not confirm the rally",
+        "paragraphs": [
+          "BEA's November 25 second estimate puts Q3 annualized real GDP growth at 4.3%, versus 3.4% initially and 2.2% in Q2. This is a revision surprise, not a consensus comparison. The US Treasury reports a 4.94% ten-year yield on November 27. Reuters notes expectations of a December rate increase. Growth supports earnings, but a high discount rate can constrain multiples."
+        ]
+      },
+      {
+        "heading": "Flows: ETFs versus mutual funds",
+        "paragraphs": [
+          "ICI's November 25 estimates for the week ended November 18 show $76.73 billion ETF net issuance against $29.01 billion long-term mutual fund outflows, a combined $47.72 billion inflow. Money market assets reached $7.98 trillion on November 24. These aggregates cover different periods and do not establish that this money funded Friday's rally."
+        ]
+      },
+      {
+        "heading": "Oil, dollar and commodity funds",
+        "paragraphs": [
+          "Reuters: Brent settled at $95.44 a barrel (down 1.2% daily, up about 3% weekly); WTI at $83.08 (down 0.7% daily). Portfolio Terminal: DXY 104.02 (+0.34%), GLD $334.40 (+2.12%), USO $137.50 (−1.71%), IBIT $33.86 (−0.62%). Fund prices are not spot prices or flows. Oil supply risk could complicate disinflation."
+        ]
+      }
+    ],
+    "market_map": "Friday November 27 closes; no live Saturday US quotes.",
+    "catalysts": [
+      "November 29: expected OPEC+ meeting (Reuters)",
+      "November 30: normal trading resumes",
+      "December 23: next GDP estimate (BEA)"
+    ],
+    "contrarian": "Bull case: earnings and broad participation justify recovery. Bear case: holiday liquidity and short covering exaggerate gains while financing costs remain high. No verified positioning data establish short covering.",
+    "bottom_line": "Watch cash flow and capital costs rather than extrapolating a single session.",
+    "disclaimer": "No verified current consensus, individual fund flows or company-order changes; no investment recommendation.",
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,297.49",
+          "change": "+1.60%",
+          "asof": "Nov 27, 2026 · close"
+        },
+        {
+          "label": "Nasdaq Composite",
+          "value": "24,129.50",
+          "change": "+2.31%",
+          "asof": "Nov 27, 2026 · close"
+        },
+        {
+          "label": "Dow Jones",
+          "value": "50,774.94",
+          "change": "+1.18%",
+          "asof": "Nov 27, 2026 · close"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,750.30",
+          "change": "+1.71%",
+          "asof": "Nov 27, 2026 · close"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Weekly index returns",
+          "unit": "%",
+          "asof": "Nov 27, 2026 · close",
+          "source_url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": 5.6,
+              "display": "+5.60%"
+            },
+            {
+              "label": "Nasdaq Composite",
+              "value": 6.68,
+              "display": "+6.68%"
+            },
+            {
+              "label": "Dow Jones",
+              "value": 5.46,
+              "display": "+5.46%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 6.53,
+              "display": "+6.53%"
+            }
+          ],
+          "note": "Price returns, previous Friday to Friday."
+        },
+        {
+          "title": "Estimated fund flows, week ended Nov 18",
+          "unit": "USD billions",
+          "asof": "Published Nov 25",
+          "source_url": "https://www.ici.org/research/stats/combined_flows",
+          "items": [
+            {
+              "label": "ETF",
+              "value": 76.73,
+              "display": "+76.73"
+            },
+            {
+              "label": "Mutual funds",
+              "value": -29.01,
+              "display": "−29.01"
+            },
+            {
+              "label": "Combined",
+              "value": 47.72,
+              "display": "+47.72"
+            }
+          ],
+          "note": "ICI estimates, not Friday flows."
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-11-24",
     "date": "2026-11-24",
     "sources": [
