@@ -1,145 +1,129 @@
 [
   {
-    "id": "2026-11-30",
-    "date": "2026-11-30",
+    "id": "2026-12-01",
+    "date": "2026-12-01",
     "sources": [
       {
-        "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
-        "title": "OPEC — ministerial statement, Nov 29"
+        "url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
+        "title": "Reuters — US copper inventories"
       },
       {
-        "url": "https://www.opec.org/pr-detail/623-29-november-2026.html",
-        "title": "OPEC — seven-country statement, Nov 29"
+        "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194",
+        "title": "Financial Times — miners"
       },
       {
-        "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-        "title": "Reuters — Black Friday"
+        "url": "https://www.home.saxo/content/articles/commodities/copper-short-term-demand-fears-collide-with-long-term-supply-constraints-18112026",
+        "title": "Saxo — copper physical market"
       },
       {
-        "url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
-        "title": "Digital Commerce 360 — Adobe data"
+        "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+        "title": "Reuters — Anthropic"
       },
       {
-        "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
-        "title": "CMSWire — AI referrals"
+        "url": "https://cirg.org/statements/1/",
+        "title": "CIRG — independent assessment"
       },
       {
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
-        "title": "Reuters — Asian markets, Nov 30"
+        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+        "title": "WIRED — cryptography"
+      },
+      {
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-46",
+        "title": "Nasdaq — extended hours"
       }
     ],
-    "title": "Demand is strong, but delivery is expensive: the hidden margin test",
+    "title": "Two risks prices alone conceal: copper trapped in the US and encryption tested by AI",
     "summary": {
-      "changed": "OPEC+ deferred quotas; online holiday sales beat forecasts.",
-      "missed": "Delivered costs and incremental profit matter more than headline volumes.",
-      "watch": "Cyber Monday, Nvidia, payrolls and yields."
+      "changed": "US exchange copper stocks exceeded one million tonnes; Anthropic published theoretical cryptography research.",
+      "missed": "Regional tightness is not a global shortage, and a mathematical breakthrough is not a Bitcoin hack.",
+      "watch": "Copper tariffs, physical premiums, cryptographers' assessments and overnight trading readiness."
     },
     "sections": [
       {
-        "heading": "Oil: a deferred decision, persistent transport costs",
+        "heading": "Copper: record inventories alongside price weakness",
         "paragraphs": [
-          "In its November 29 statement, OPEC+ deferred a decision on future production levels until June 6, 2027 or earlier. Seven members separately reported shipping and insurance costs exceeding one-third of commodity value. This is the group's assessment, not an independent estimate for every route. Quotas are not delivered barrels: elevated delivery costs can sustain inflation even without an output change. For tanker companies, freight rates, distances and insurance matter more than crude prices alone."
+          "Reuters reported on December 1 that US exchange warehouses held 1,006,114 tonnes: 731,914 at COMEX and 274,200 at LME. Potential January tariffs helped divert metal to the US. FT reported that approximately 94% of the two networks' stocks were in the US, not 94% of global inventories.",
+          "FT reported copper falling from nearly $15,000 per tonne in September to about $12,170, an approximate calculated decline of 19%. The MSCI mining index lost about 25% from its August peak, Freeport nearly 40% and Southern Copper roughly a third. These are not live closing quotes.",
+          "Saxo reported a temporary premium exceeding $2,100 per tonne for November versus December Shanghai contracts in mid-November. Expiry mechanics mattered, but low stocks suggest regional physical tightness. Removing tariff risk could release metal back into markets outside the US."
         ]
       },
       {
-        "heading": "Consumers: a positive surprise, not necessarily profits",
+        "heading": "Anthropic: future risk, not a practical breach",
         "paragraphs": [
-          "Adobe data reported by Reuters and Digital Commerce 360 put Black Friday online sales at $13.1 billion, up 11.1% year on year, versus a $12.9 billion forecast. The $200 million beat is about 1.55%. Cyber Monday is forecast at $15.1 billion, up 6.2% annually; no actual result yet. Sales are nominal. For AMZN, WMT and SHOP, distinguish transaction volume, recognized revenue, shipping costs and discounts."
+          "Four theoretical lattice cryptography papers were released November 30, with assistance from unreleased Claude models. The work reduces long-term confidence in some mathematical foundations of ML-KEM and ML-DSA, but demonstrates no practical attack on current standards.",
+          "Independent CIRG reviewers recommend continuing, not delaying, migration to post-quantum cryptography. No Bitcoin or Ethereum breach was demonstrated. No evidence establishes that the finding caused a specific crypto price movement.",
+          "Potential implications include demand for crypto-agile infrastructure and security upgrades. No new revenue for any specific cybersecurity company has been established."
         ]
       },
       {
-        "heading": "AI: commercial value versus capital costs",
+        "heading": "Market structure: 23/5 trading",
         "paragraphs": [
-          "CMSWire, citing Adobe, reports that AI-referred traffic's conversion advantage increased from 38% on Black Friday 2025 to 68% this year, a 30-percentage-point difference. This does not establish causality: AI referrals may select shoppers already intent on buying. Better conversion also does not establish adequate returns on data-center investments. The test is incremental profit after computing, marketing and financing costs."
-        ]
-      },
-      {
-        "heading": "Markets and rates: the week's test",
-        "paragraphs": [
-          "Reuters reported an early Monday rebound in Asia, with attention on Nvidia and Friday's US employment report. There is no new US cash-session close yet. Market pricing points toward a December rate increase, not a policy decision. Strong consumption alongside elevated energy costs may constrain multiple expansion. Quotes from later updates must not be represented as available this morning."
-        ]
-      },
-      {
-        "heading": "Reference point from the previous brief",
-        "paragraphs": [
-          "At the November 27 close, the previous repository brief reported S&P 500 at 7,297.49 (+1.60% daily, +7.12% trailing year), Nasdaq at 24,129.50 (+2.31%, +3.94% respectively), and a 4.94% ten-year Treasury yield. ICI's estimate for the week ended November 18 was a combined $47.72 billion inflow into long-term funds and ETFs. These are historical figures carried from the previous brief, not independently reverified in this run; they do not establish today's flows. Current FX, oil, gold and fund quotes were not verified at the cutoff."
+          "Nasdaq plans nearly continuous trading from December 6 New York time, subject to readiness. Israeli broker support has not been verified. Overnight liquidity and spreads will be important measures of success."
         ]
       }
     ],
-    "market_map": "Nov 30 morning; no new US cash close.",
-    "catalysts": [
-      "Nov 30: Cyber Monday and normal US trading",
-      "Dec 4: US employment report",
-      "Dec 9: Fed decision",
-      "Jun 6, 2027: OPEC+ meeting, potentially earlier"
+    "market_map": [
+      "FCX/SCCO: sensitivity to copper prices and production costs.",
+      "FPS: potential input cost exposure depending on contracts and hedging.",
+      "IBIT: no evidence of a Bitcoin breach from this research.",
+      "Equity benchmarks, bond and FX quotes were not reverified for this update."
     ],
-    "contrarian": "Bull: demand and AI efficiency offset logistics costs. Bear: discounts, shipping and expensive capital absorb revenue gains. Test against gross margins, cash conversion and yields rather than sales alone.",
-    "bottom_line": "Separate growth in activity from growth in economic profit.",
-    "disclaimer": "No independently verified fresh asset prices or fund flows at cutoff; no investment recommendation.",
+    "catalysts": {
+      "24 hours": [
+        "Monitor cryptographers' responses and copper prices."
+      ],
+      "7 days": [
+        "Nasdaq overnight trading readiness."
+      ],
+      "30 days": [
+        "US copper tariff policy developments."
+      ]
+    },
+    "contrarian": {
+      "consensus": "Copper weakness reflects slowing demand; the discovery raises encryption concerns.",
+      "why_right": "Investment slowdown could reduce demand; mathematical methods may improve.",
+      "why_wrong": "Regional physical tightness could support prices; the research is not a practical attack.",
+      "falsifiers": [
+        "Changes in physical stocks and premiums",
+        "Practical compromise of standards or independent validation"
+      ]
+    },
+    "bottom_line": "This update focuses on two events missed in the morning. Distinguish structural risks from immediate price reactions.",
+    "disclaimer": "General information, not an investment recommendation.",
     "visuals": {
       "cards": [
         {
-          "label": "Black Friday online sales",
-          "value": "$13.1B",
-          "change": "+11.1% YoY",
-          "asof": "27.11.2026"
+          "label": "US copper inventories",
+          "value": "1,006,114 tonnes",
+          "asof": "2026-12-01",
+          "note": "Reuters; exchange stocks only"
         },
         {
-          "label": "Black Friday forecast",
-          "value": "$12.9B",
-          "asof": "Pre-event forecast"
-        },
-        {
-          "label": "Cyber Monday forecast",
-          "value": "$15.1B",
-          "change": "+6.2% YoY",
-          "asof": "30.11.2026",
-          "note": "Forecast, not actual"
-        },
-        {
-          "label": "AI referral conversion advantage",
-          "value": "+68%",
-          "asof": "27.11.2026"
+          "label": "Copper per FT",
+          "value": "About $12,170/tonne",
+          "asof": "2026-12-01",
+          "note": "Reported quote, not a closing price"
         }
       ],
       "charts": [
         {
-          "title": "Black Friday online sales: forecast versus actual",
-          "unit": "USD billions",
-          "asof": "27.11.2026",
-          "source_url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+          "title": "Copper in US exchange warehouses",
+          "unit": "tonnes",
+          "asof": "2026-12-01",
+          "source_url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
           "items": [
             {
-              "label": "Forecast",
-              "value": 12.9,
-              "display": "$12.9B"
+              "label": "COMEX",
+              "value": 731914,
+              "display": "731,914"
             },
             {
-              "label": "Actual",
-              "value": 13.1,
-              "display": "$13.1B"
+              "label": "LME",
+              "value": 274200,
+              "display": "274,200"
             }
           ],
-          "note": "Nominal online sales, Adobe data."
-        },
-        {
-          "title": "AI referral conversion advantage",
-          "unit": "%",
-          "asof": "27.11.2026",
-          "source_url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
-          "items": [
-            {
-              "label": "2025",
-              "value": 38,
-              "display": "+38%"
-            },
-            {
-              "label": "2026",
-              "value": 68,
-              "display": "+68%"
-            }
-          ],
-          "note": "Relative to non-AI traffic; not causal."
+          "note": "Reuters data; not global stocks."
         }
       ]
     }

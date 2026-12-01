@@ -1,5 +1,150 @@
 [
   {
+    "id": "2026-11-30",
+    "date": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+        "title": "OPEC — ministerial statement, Nov 29"
+      },
+      {
+        "url": "https://www.opec.org/pr-detail/623-29-november-2026.html",
+        "title": "OPEC — seven-country statement, Nov 29"
+      },
+      {
+        "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+        "title": "Reuters — Black Friday"
+      },
+      {
+        "url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+        "title": "Digital Commerce 360 — Adobe data"
+      },
+      {
+        "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+        "title": "CMSWire — AI referrals"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+        "title": "Reuters — Asian markets, Nov 30"
+      }
+    ],
+    "title": "Demand is strong, but delivery is expensive: the hidden margin test",
+    "summary": {
+      "changed": "OPEC+ deferred quotas; online holiday sales beat forecasts.",
+      "missed": "Delivered costs and incremental profit matter more than headline volumes.",
+      "watch": "Cyber Monday, Nvidia, payrolls and yields."
+    },
+    "sections": [
+      {
+        "heading": "Oil: a deferred decision, persistent transport costs",
+        "paragraphs": [
+          "In its November 29 statement, OPEC+ deferred a decision on future production levels until June 6, 2027 or earlier. Seven members separately reported shipping and insurance costs exceeding one-third of commodity value. This is the group's assessment, not an independent estimate for every route. Quotas are not delivered barrels: elevated delivery costs can sustain inflation even without an output change. For tanker companies, freight rates, distances and insurance matter more than crude prices alone."
+        ]
+      },
+      {
+        "heading": "Consumers: a positive surprise, not necessarily profits",
+        "paragraphs": [
+          "Adobe data reported by Reuters and Digital Commerce 360 put Black Friday online sales at $13.1 billion, up 11.1% year on year, versus a $12.9 billion forecast. The $200 million beat is about 1.55%. Cyber Monday is forecast at $15.1 billion, up 6.2% annually; no actual result yet. Sales are nominal. For AMZN, WMT and SHOP, distinguish transaction volume, recognized revenue, shipping costs and discounts."
+        ]
+      },
+      {
+        "heading": "AI: commercial value versus capital costs",
+        "paragraphs": [
+          "CMSWire, citing Adobe, reports that AI-referred traffic's conversion advantage increased from 38% on Black Friday 2025 to 68% this year, a 30-percentage-point difference. This does not establish causality: AI referrals may select shoppers already intent on buying. Better conversion also does not establish adequate returns on data-center investments. The test is incremental profit after computing, marketing and financing costs."
+        ]
+      },
+      {
+        "heading": "Markets and rates: the week's test",
+        "paragraphs": [
+          "Reuters reported an early Monday rebound in Asia, with attention on Nvidia and Friday's US employment report. There is no new US cash-session close yet. Market pricing points toward a December rate increase, not a policy decision. Strong consumption alongside elevated energy costs may constrain multiple expansion. Quotes from later updates must not be represented as available this morning."
+        ]
+      },
+      {
+        "heading": "Reference point from the previous brief",
+        "paragraphs": [
+          "At the November 27 close, the previous repository brief reported S&P 500 at 7,297.49 (+1.60% daily, +7.12% trailing year), Nasdaq at 24,129.50 (+2.31%, +3.94% respectively), and a 4.94% ten-year Treasury yield. ICI's estimate for the week ended November 18 was a combined $47.72 billion inflow into long-term funds and ETFs. These are historical figures carried from the previous brief, not independently reverified in this run; they do not establish today's flows. Current FX, oil, gold and fund quotes were not verified at the cutoff."
+        ]
+      }
+    ],
+    "market_map": "Nov 30 morning; no new US cash close.",
+    "catalysts": [
+      "Nov 30: Cyber Monday and normal US trading",
+      "Dec 4: US employment report",
+      "Dec 9: Fed decision",
+      "Jun 6, 2027: OPEC+ meeting, potentially earlier"
+    ],
+    "contrarian": "Bull: demand and AI efficiency offset logistics costs. Bear: discounts, shipping and expensive capital absorb revenue gains. Test against gross margins, cash conversion and yields rather than sales alone.",
+    "bottom_line": "Separate growth in activity from growth in economic profit.",
+    "disclaimer": "No independently verified fresh asset prices or fund flows at cutoff; no investment recommendation.",
+    "visuals": {
+      "cards": [
+        {
+          "label": "Black Friday online sales",
+          "value": "$13.1B",
+          "change": "+11.1% YoY",
+          "asof": "27.11.2026"
+        },
+        {
+          "label": "Black Friday forecast",
+          "value": "$12.9B",
+          "asof": "Pre-event forecast"
+        },
+        {
+          "label": "Cyber Monday forecast",
+          "value": "$15.1B",
+          "change": "+6.2% YoY",
+          "asof": "30.11.2026",
+          "note": "Forecast, not actual"
+        },
+        {
+          "label": "AI referral conversion advantage",
+          "value": "+68%",
+          "asof": "27.11.2026"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Black Friday online sales: forecast versus actual",
+          "unit": "USD billions",
+          "asof": "27.11.2026",
+          "source_url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+          "items": [
+            {
+              "label": "Forecast",
+              "value": 12.9,
+              "display": "$12.9B"
+            },
+            {
+              "label": "Actual",
+              "value": 13.1,
+              "display": "$13.1B"
+            }
+          ],
+          "note": "Nominal online sales, Adobe data."
+        },
+        {
+          "title": "AI referral conversion advantage",
+          "unit": "%",
+          "asof": "27.11.2026",
+          "source_url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+          "items": [
+            {
+              "label": "2025",
+              "value": 38,
+              "display": "+38%"
+            },
+            {
+              "label": "2026",
+              "value": 68,
+              "display": "+68%"
+            }
+          ],
+          "note": "Relative to non-AI traffic; not causal."
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-11-28",
     "date": "2026-11-28",
     "sources": [
