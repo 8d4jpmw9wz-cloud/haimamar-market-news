@@ -1,129 +1,161 @@
 [
   {
-    "id": "2026-12-01",
-    "date": "2026-12-01",
-    "sources": [
-      {
-        "url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
-        "title": "Reuters — US copper inventories"
-      },
-      {
-        "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194",
-        "title": "Financial Times — miners"
-      },
-      {
-        "url": "https://www.home.saxo/content/articles/commodities/copper-short-term-demand-fears-collide-with-long-term-supply-constraints-18112026",
-        "title": "Saxo — copper physical market"
-      },
-      {
-        "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
-        "title": "Reuters — Anthropic"
-      },
-      {
-        "url": "https://cirg.org/statements/1/",
-        "title": "CIRG — independent assessment"
-      },
-      {
-        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-        "title": "WIRED — cryptography"
-      },
-      {
-        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-46",
-        "title": "Nasdaq — extended hours"
-      }
-    ],
-    "title": "Two risks prices alone conceal: copper trapped in the US and encryption tested by AI",
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "The rally meets the oil barrel: supply risk returns as Treasury yields cross 5%",
     "summary": {
-      "changed": "US exchange copper stocks exceeded one million tonnes; Anthropic published theoretical cryptography research.",
-      "missed": "Regional tightness is not a global shortage, and a mathematical breakthrough is not a Bitcoin hack.",
-      "watch": "Copper tariffs, physical premiums, cryptographers' assessments and overnight trading readiness."
+      "changed": "Brent jumped 4.8% to $94.79 on December 1; the ten-year yield reached about 5.06% as AI stocks rallied.",
+      "missed": "Equity gains do not erase the dual risk of expensive energy and funding.",
+      "watch": "Verify shipping disruptions, employment, yields and credit spreads."
     },
     "sections": [
       {
-        "heading": "Copper: record inventories alongside price weakness",
+        "heading": "Energy and shipping",
         "paragraphs": [
-          "Reuters reported on December 1 that US exchange warehouses held 1,006,114 tonnes: 731,914 at COMEX and 274,200 at LME. Potential January tariffs helped divert metal to the US. FT reported that approximately 94% of the two networks' stocks were in the US, not 94% of global inventories.",
-          "FT reported copper falling from nearly $15,000 per tonne in September to about $12,170, an approximate calculated decline of 19%. The MSCI mining index lost about 25% from its August peak, Freeport nearly 40% and Southern Copper roughly a third. These are not live closing quotes.",
-          "Saxo reported a temporary premium exceeding $2,100 per tonne for November versus December Shanghai contracts in mid-November. Expiry mechanics mattered, but low stocks suggest regional physical tightness. Removing tariff risk could release metal back into markets outside the US."
+          "Reuters reported Iranian claims of tanker incidents in Hormuz; these claims are not independently verified here. Brent settled at $94.79, up 4.8%, per AP. Insurance and freight may become more expensive even without a confirmed production decline.",
+          "Tanker operators such as FRO face two-sided exposure: rates may rise, but route closures can reduce cargoes and raise costs. No fresh verified freight rates are available."
         ]
       },
       {
-        "heading": "Anthropic: future risk, not a practical breach",
+        "heading": "Equities versus bonds",
         "paragraphs": [
-          "Four theoretical lattice cryptography papers were released November 30, with assistance from unreleased Claude models. The work reduces long-term confidence in some mathematical foundations of ML-KEM and ML-DSA, but demonstrates no practical attack on current standards.",
-          "Independent CIRG reviewers recommend continuing, not delaying, migration to post-quantum cryptography. No Bitcoin or Ethereum breach was demonstrated. No evidence establishes that the finding caused a specific crypto price movement.",
-          "Potential implications include demand for crypto-agile infrastructure and security upgrades. No new revenue for any specific cybersecurity company has been established."
+          "AP: S&P 500 rose 0.8%, Nasdaq 1.3%, Dow 0.2% and Nvidia 2.8% on December 1. The ten-year yield rose to about 5.06%. The S&P remained about 5.3% below its October record. Real estate weakened.",
+          "AI earnings may support stocks, but higher discount rates challenge capital-intensive firms. The rally does not establish improved cash flow or credit spreads."
         ]
       },
       {
-        "heading": "Market structure: 23/5 trading",
+        "heading": "Macro and FX",
         "paragraphs": [
-          "Nasdaq plans nearly continuous trading from December 6 New York time, subject to readiness. Israeli broker support has not been verified. Overnight liquidity and spreads will be important measures of success."
+          "The Concept Trading reports JOLTS openings of 7.739m versus 7.44m expected and ISM manufacturing of 55.4 versus 55.0. These secondary figures were not checked against official releases. UK manufacturing PMI was 53 according to Reuters as syndicated by Global Banking & Finance; euro-area inflation eased to 3.7% per the Guardian.",
+          "The WSJ Dollar Index (not DXY) rose 0.26% to 99.29, up 3.51% YTD and 2.59% year on year. A stronger dollar and higher rates pressure international financing."
+        ]
+      },
+      {
+        "heading": "Anomaly watch: copper, encryption and exchanges",
+        "paragraphs": [
+          "Copper and encryption were covered on December 1. The Times reports Anthropic's research remains theoretical and requires enormous computing resources; the company also delayed new-model pretraining by at least six weeks for security and alignment. No Bitcoin breach was demonstrated. No fresh copper inventory figures or further 23/5 launch changes were verified.",
+          "ETF flows, crypto prices, credit spreads and annual equity-index returns were not verified in this run and are not presented as current data."
         ]
       }
     ],
     "market_map": [
-      "FCX/SCCO: sensitivity to copper prices and production costs.",
-      "FPS: potential input cost exposure depending on contracts and hedging.",
-      "IBIT: no evidence of a Bitcoin breach from this research.",
-      "Equity benchmarks, bond and FX quotes were not reverified for this update."
+      "Dec 1 close: S&P +0.8%, Nasdaq +1.3%, Dow +0.2%, NVDA +2.8%.",
+      "Brent $94.79 (+4.8%); 10-year yield about 5.06%.",
+      "WSJ Dollar Index 99.29 (+0.26%)."
     ],
     "catalysts": {
       "24 hours": [
-        "Monitor cryptographers' responses and copper prices."
+        "Confirm shipping disruptions and energy prices"
       ],
       "7 days": [
-        "Nasdaq overnight trading readiness."
+        "Jobs report and extended trading preparations; verify official dates"
       ],
       "30 days": [
-        "US copper tariff policy developments."
+        "Rate policy, inflation and capital spending guidance"
       ]
     },
     "contrarian": {
-      "consensus": "Copper weakness reflects slowing demand; the discovery raises encryption concerns.",
-      "why_right": "Investment slowdown could reduce demand; mathematical methods may improve.",
-      "why_wrong": "Regional physical tightness could support prices; the research is not a practical attack.",
+      "consensus": "AI recovery signals renewed risk appetite.",
+      "why_right": "Strong demand and earnings can outweigh high rates.",
+      "why_wrong": "A persistent energy shock may raise inflation and discount rates simultaneously.",
       "falsifiers": [
-        "Changes in physical stocks and premiums",
-        "Practical compromise of standards or independent validation"
+        "Sustained declines in oil and yields alongside improving market breadth."
       ]
     },
-    "bottom_line": "This update focuses on two events missed in the morning. Distinguish structural risks from immediate price reactions.",
-    "disclaimer": "General information, not an investment recommendation.",
+    "bottom_line": "The rally's test is earnings resilience against energy and capital costs, not just chip prices.",
+    "disclaimer": "Research only; I am not a financial advisor. Secondary sources are identified.",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/8350c15ef1bf5669e44ec0e4163d64f9",
+        "title": "AP — US market close"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/",
+        "title": "Reuters — oil"
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/major-gulf-markets-fall-saudi-houthi-conflict-widens-2026-12-01/",
+        "title": "Reuters — Gulf markets"
+      },
+      {
+        "url": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8",
+        "title": "WSJ — dollar index"
+      },
+      {
+        "url": "https://www.thetimes.com/business/technology/article/anthropic-shares-rise-as-dario-amodei-says-it-has-delayed-new-model-xt2dtf6rd",
+        "title": "The Times — encryption"
+      },
+      {
+        "url": "https://prop.theconcepttrader.com/market-snapshot-december-2nd-2026/",
+        "title": "The Concept Trading — market snapshot (secondary)"
+      },
+      {
+        "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+        "title": "Guardian — macro and industry"
+      }
+    ],
     "visuals": {
       "cards": [
         {
-          "label": "US copper inventories",
-          "value": "1,006,114 tonnes",
+          "label": "Brent",
+          "value": "$94.79",
+          "change": "+4.8%",
           "asof": "2026-12-01",
-          "note": "Reuters; exchange stocks only"
+          "note": "Close"
         },
         {
-          "label": "Copper per FT",
-          "value": "About $12,170/tonne",
+          "label": "10-year Treasury",
+          "value": "5.06%",
           "asof": "2026-12-01",
-          "note": "Reported quote, not a closing price"
+          "note": "Approximate, AP"
+        },
+        {
+          "label": "S&P 500",
+          "value": "+0.8%",
+          "asof": "2026-12-01",
+          "note": "Closing change"
+        },
+        {
+          "label": "WSJ Dollar Index",
+          "value": "99.29",
+          "change": "+0.26%",
+          "asof": "2026-12-01"
         }
       ],
       "charts": [
         {
-          "title": "Copper in US exchange warehouses",
-          "unit": "tonnes",
+          "title": "Daily closing changes",
+          "unit": "%",
           "asof": "2026-12-01",
-          "source_url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
+          "source_url": "https://apnews.com/article/8350c15ef1bf5669e44ec0e4163d64f9",
           "items": [
             {
-              "label": "COMEX",
-              "value": 731914,
-              "display": "731,914"
+              "label": "S&P 500",
+              "value": 0.8,
+              "display": "+0.8%"
             },
             {
-              "label": "LME",
-              "value": 274200,
-              "display": "274,200"
+              "label": "Nasdaq",
+              "value": 1.3,
+              "display": "+1.3%"
+            },
+            {
+              "label": "Dow",
+              "value": 0.2,
+              "display": "+0.2%"
+            },
+            {
+              "label": "Nvidia",
+              "value": 2.8,
+              "display": "+2.8%"
+            },
+            {
+              "label": "Brent",
+              "value": 4.8,
+              "display": "+4.8%"
             }
           ],
-          "note": "Reuters data; not global stocks."
+          "note": "Rounded figures per AP"
         }
       ]
     }

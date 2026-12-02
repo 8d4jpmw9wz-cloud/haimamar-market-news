@@ -1,5 +1,134 @@
 [
   {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
+        "title": "Reuters — US copper inventories"
+      },
+      {
+        "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194",
+        "title": "Financial Times — miners"
+      },
+      {
+        "url": "https://www.home.saxo/content/articles/commodities/copper-short-term-demand-fears-collide-with-long-term-supply-constraints-18112026",
+        "title": "Saxo — copper physical market"
+      },
+      {
+        "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+        "title": "Reuters — Anthropic"
+      },
+      {
+        "url": "https://cirg.org/statements/1/",
+        "title": "CIRG — independent assessment"
+      },
+      {
+        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+        "title": "WIRED — cryptography"
+      },
+      {
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-46",
+        "title": "Nasdaq — extended hours"
+      }
+    ],
+    "title": "Two risks prices alone conceal: copper trapped in the US and encryption tested by AI",
+    "summary": {
+      "changed": "US exchange copper stocks exceeded one million tonnes; Anthropic published theoretical cryptography research.",
+      "missed": "Regional tightness is not a global shortage, and a mathematical breakthrough is not a Bitcoin hack.",
+      "watch": "Copper tariffs, physical premiums, cryptographers' assessments and overnight trading readiness."
+    },
+    "sections": [
+      {
+        "heading": "Copper: record inventories alongside price weakness",
+        "paragraphs": [
+          "Reuters reported on December 1 that US exchange warehouses held 1,006,114 tonnes: 731,914 at COMEX and 274,200 at LME. Potential January tariffs helped divert metal to the US. FT reported that approximately 94% of the two networks' stocks were in the US, not 94% of global inventories.",
+          "FT reported copper falling from nearly $15,000 per tonne in September to about $12,170, an approximate calculated decline of 19%. The MSCI mining index lost about 25% from its August peak, Freeport nearly 40% and Southern Copper roughly a third. These are not live closing quotes.",
+          "Saxo reported a temporary premium exceeding $2,100 per tonne for November versus December Shanghai contracts in mid-November. Expiry mechanics mattered, but low stocks suggest regional physical tightness. Removing tariff risk could release metal back into markets outside the US."
+        ]
+      },
+      {
+        "heading": "Anthropic: future risk, not a practical breach",
+        "paragraphs": [
+          "Four theoretical lattice cryptography papers were released November 30, with assistance from unreleased Claude models. The work reduces long-term confidence in some mathematical foundations of ML-KEM and ML-DSA, but demonstrates no practical attack on current standards.",
+          "Independent CIRG reviewers recommend continuing, not delaying, migration to post-quantum cryptography. No Bitcoin or Ethereum breach was demonstrated. No evidence establishes that the finding caused a specific crypto price movement.",
+          "Potential implications include demand for crypto-agile infrastructure and security upgrades. No new revenue for any specific cybersecurity company has been established."
+        ]
+      },
+      {
+        "heading": "Market structure: 23/5 trading",
+        "paragraphs": [
+          "Nasdaq plans nearly continuous trading from December 6 New York time, subject to readiness. Israeli broker support has not been verified. Overnight liquidity and spreads will be important measures of success."
+        ]
+      }
+    ],
+    "market_map": [
+      "FCX/SCCO: sensitivity to copper prices and production costs.",
+      "FPS: potential input cost exposure depending on contracts and hedging.",
+      "IBIT: no evidence of a Bitcoin breach from this research.",
+      "Equity benchmarks, bond and FX quotes were not reverified for this update."
+    ],
+    "catalysts": {
+      "24 hours": [
+        "Monitor cryptographers' responses and copper prices."
+      ],
+      "7 days": [
+        "Nasdaq overnight trading readiness."
+      ],
+      "30 days": [
+        "US copper tariff policy developments."
+      ]
+    },
+    "contrarian": {
+      "consensus": "Copper weakness reflects slowing demand; the discovery raises encryption concerns.",
+      "why_right": "Investment slowdown could reduce demand; mathematical methods may improve.",
+      "why_wrong": "Regional physical tightness could support prices; the research is not a practical attack.",
+      "falsifiers": [
+        "Changes in physical stocks and premiums",
+        "Practical compromise of standards or independent validation"
+      ]
+    },
+    "bottom_line": "This update focuses on two events missed in the morning. Distinguish structural risks from immediate price reactions.",
+    "disclaimer": "General information, not an investment recommendation.",
+    "visuals": {
+      "cards": [
+        {
+          "label": "US copper inventories",
+          "value": "1,006,114 tonnes",
+          "asof": "2026-12-01",
+          "note": "Reuters; exchange stocks only"
+        },
+        {
+          "label": "Copper per FT",
+          "value": "About $12,170/tonne",
+          "asof": "2026-12-01",
+          "note": "Reported quote, not a closing price"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Copper in US exchange warehouses",
+          "unit": "tonnes",
+          "asof": "2026-12-01",
+          "source_url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
+          "items": [
+            {
+              "label": "COMEX",
+              "value": 731914,
+              "display": "731,914"
+            },
+            {
+              "label": "LME",
+              "value": 274200,
+              "display": "274,200"
+            }
+          ],
+          "note": "Reuters data; not global stocks."
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-11-30",
     "date": "2026-11-30",
     "sources": [
