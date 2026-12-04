@@ -1,5 +1,208 @@
 [
   {
+    "id": "2026-12-03",
+    "date": "2026-12-03",
+    "title": "אחרי באפט: משמעת ההון חוזרת למרכז הבמה כשהראלי ב-AI מתפצל",
+    "summary": {
+      "changed": "ברקשייר אישרה את מותו של באפט ב-1 בדצמבר; הטכנולוגיה פיגרה ב-2 בדצמבר בעוד סנופלייק העלתה תחזית.",
+      "missed": "המדד מסתיר פערים בתוצאות הקצאת ההון; התחייבויות ענן הן גם עלויות.",
+      "watch": "תעסוקה, הפד, מרווחי אשראי ומלאי נחושת אזורי."
+    },
+    "sections": [
+      {
+        "heading": "באפט והירושה",
+        "paragraphs": [
+          "בהודעה הרשמית מ-1 בדצמבר אישרה ברקשייר שוורן באפט נפטר בגיל 96. גרג אייבל כבר מנהל את החברה; AP מדווחת על יתרות מזומן מעל 375 מיליארד דולר. השאלה היא הקצאת המזומן ולא איוש תפקיד המנכ״ל. יש לבחון רכישות עצמיות, רכישת חברות וחיתום ביטוחי."
+        ]
+      },
+      {
+        "heading": "התפצלות השוק",
+        "paragraphs": [
+          "בסגירת 2 בדצמבר: דאו +0.63%, נאסד״ק -0.45%, S&P -0.04%, ראסל +0.55%. לפי Portfolio Terminal אנבידיה ירדה 3.16%, מיקרון 1.65%, ויזה עלתה 1.92% ולילי 2.44%. הפער בין דאו לנאסד״ק 1.08 נקודות אחוז. התמונה מתיישבת עם רוטציה אך אינה מוכיחה זרימות כספים."
+        ]
+      },
+      {
+        "heading": "כלכלת ה-AI",
+        "paragraphs": [
+          "Reuters דיווחה שסנופלייק העלתה תחזית הכנסות מוצר שנתית והרחיבה התחייבות לחמש שנים ל-Azure; המניה עלתה 8% באפטר. הכנסות ספק הן הוצאות לקוח: יש לבחון תוספת רווח גולמי, המרה למזומן והתחייבויות חוזיות, ולא להתייחס לכל עסקת ענן כרווח חדש נטו לתעשייה."
+        ]
+      },
+      {
+        "heading": "ריבית ואשראי",
+        "paragraphs": [
+          "לפי Reuters נתוני ADP הצביעו על תוספת 76 אלף משרות פרטיות בנובמבר. סקר הכלכלנים שלה צופה העלאת ריבית ב-9 בדצמבר ועוד אחת ברבעון הראשון. תשואת עשר שנים בסגירת 2 בדצמבר 5.076%, עלייה של 2.2 נ״ב לפי Portfolio Terminal. WSJ דיווח על חולשה באג״ח חברות הקשורות ל-AI; אין מרווח מאומת. ריבית היוון גבוהה מעלה את רף כדאיות ההשקעות."
+        ]
+      },
+      {
+        "heading": "נחושת ואנרגיה",
+        "paragraphs": [
+          "סקירת UOB האינדיקטיבית מ-3 בדצמבר 07:58 שעון סינגפור: נחושת LME מזומן 12,255 דולר לטונה, ללא שינוי יומי, +5.5% בחמישה ימים, -2.7% מתחילת השנה; ברנט 95.33 דולר (+0.6%, +54% מתחילת השנה), WTI 86.99 (+0.7%, +50.1%), חוזי זהב 3,651.9 (+1.4%, -16.7%). ScrapMonster ב-2 בדצמבר ציטט מלאי בורסות מ-1 בדצמבר: COMEX 731,914 טונות ו-LME בארה״ב 274,200. ריכוז אזורי אינו מחסור עולמי. Reuters דיווחה על עלייה מעל הצפי במלאי דלק בארה״ב, גורם מקזז לסיכון השיט."
+        ]
+      },
+      {
+        "heading": "מכ״ם חריגים",
+        "paragraphs": [
+          "בסגירת 2 בדצמבר לפי Portfolio Terminal: IBIT 33.72 דולר (-1.37%), GLD 335.46 (+1.46%), DXY 104.85 (+0.12%). מחירי הקרנות אינם מחירי ספוט או זרימות. לא אומתו עצמאית מלאי SHFE חדש, פריצת דרך קריפטוגרפית נוספת, שינוי בשעות המסחר או זרימות ETF בהרצה זו; המחקר הקודם של Anthropic אינו ראיה לפריצת ביטקוין."
+        ]
+      }
+    ],
+    "market_map": [
+      "S&P 500: 7,401.26; יומי -0.04%; YTD +8.12%; שנה +8.37%",
+      "Dow: 51,257.32; יומי +0.63%; YTD +6.65%; שנה +7.97%",
+      "Nasdaq: 24,689.01; יומי -0.45%; YTD +6.23%; שנה +5.45%",
+      "Russell 2000: 2,781.24; יומי +0.55%; YTD +12.06%; שנה +12.83%"
+    ],
+    "catalysts": {
+      "24 שעות": [
+        "התפתחויות רגולטוריות באנבידיה והשלכות תזרימיות בסנופלייק"
+      ],
+      "7 ימים": [
+        "תעסוקה 4 בדצמבר; פד 9 בדצמבר; אימות השקת מסחר מורחב"
+      ],
+      "30 ימים": [
+        "הקצאת הון בברקשייר, מכסי נחושת ומרווחי אשראי"
+      ]
+    },
+    "contrarian": {
+      "consensus": "צמיחת AI תומכת בשווי.",
+      "why_right": "הכנסות תוכנה גבוהות עשויות להצדיק השקעות תשתית.",
+      "why_wrong": "התחייבויות ומימון יקר עלולים לבלוע תשואה נוספת.",
+      "falsifiers": [
+        "שיפור בתזרים חופשי וצמצום מרווחי אשראי למרות עליית השקעות."
+      ]
+    },
+    "bottom_line": "משמעת הקצאת הון, ולא חשיפה לתמה בלבד, היא המבחן.",
+    "disclaimer": "מחקר בלבד; איני יועץ השקעות. נתונים משניים וציטוטים אינדיקטיביים מסומנים.",
+    "sources": [
+      {
+        "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+        "title": "Berkshire — official announcement"
+      },
+      {
+        "url": "https://apnews.com/article/62e92ff252bafc006a980469b9a9f0ab",
+        "title": "AP — succession"
+      },
+      {
+        "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+        "title": "Reuters — Wall Street"
+      },
+      {
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-2-2026",
+        "title": "Portfolio Terminal — closing data"
+      },
+      {
+        "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+        "title": "Reuters — Fed poll"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "title": "Reuters — global markets"
+      },
+      {
+        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+        "title": "Reuters — Snowflake"
+      },
+      {
+        "url": "https://www.uobgroup.com/assets/web-resources/research/pdf/MO_261203.pdf",
+        "title": "UOB — commodity snapshot"
+      },
+      {
+        "url": "https://www.scrapmonster.com/news/copper/copper-rebounds-after-15-november-selloff-2026-12-2/100615",
+        "title": "ScrapMonster — copper inventories"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
+        "title": "Reuters — oil"
+      },
+      {
+        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
+        "title": "WSJ — credit and stocks"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,401.26",
+          "change": "-0.04%",
+          "asof": "2026-12-02",
+          "note": "סגירה רגילה"
+        },
+        {
+          "label": "Dow",
+          "value": "51,257.32",
+          "change": "+0.63%",
+          "asof": "2026-12-02",
+          "note": "סגירה רגילה"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,689.01",
+          "change": "-0.45%",
+          "asof": "2026-12-02",
+          "note": "סגירה רגילה"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,781.24",
+          "change": "+0.55%",
+          "asof": "2026-12-02",
+          "note": "סגירה רגילה"
+        }
+      ],
+      "charts": [
+        {
+          "title": "שינוי יומי במדדים",
+          "unit": "%",
+          "asof": "2026-12-02",
+          "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-2-2026",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": -0.04,
+              "display": "-0.04%"
+            },
+            {
+              "label": "Dow",
+              "value": 0.63,
+              "display": "+0.63%"
+            },
+            {
+              "label": "Nasdaq",
+              "value": -0.45,
+              "display": "-0.45%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 0.55,
+              "display": "+0.55%"
+            }
+          ],
+          "note": "סגירה רגילה"
+        },
+        {
+          "title": "מלאי נחושת במחסני בורסות בארה״ב",
+          "unit": "טונות",
+          "asof": "2026-12-01",
+          "source_url": "https://www.scrapmonster.com/news/copper/copper-rebounds-after-15-november-selloff-2026-12-2/100615",
+          "items": [
+            {
+              "label": "COMEX",
+              "value": 731914,
+              "display": "731,914"
+            },
+            {
+              "label": "LME US",
+              "value": 274200,
+              "display": "274,200"
+            }
+          ],
+          "note": "דווח ב-2 בדצמבר; לא מלאי עולמי"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-02",
     "date": "2026-12-02",
     "title": "הראלי פוגש את חבית הנפט: סיכון האספקה חוזר בדיוק כשהאג״ח חוצה 5%",

@@ -1,5 +1,208 @@
 [
   {
+    "id": "2026-12-03",
+    "date": "2026-12-03",
+    "title": "After Buffett: capital discipline returns as AI stocks diverge",
+    "summary": {
+      "changed": "Berkshire confirmed Buffett's death on December 1; technology lagged on December 2 while Snowflake raised guidance.",
+      "missed": "The index masks divergent capital allocation outcomes; cloud commitments are also costs.",
+      "watch": "Payrolls, Fed, credit spreads and copper regional inventories."
+    },
+    "sections": [
+      {
+        "heading": "Buffett and succession",
+        "paragraphs": [
+          "Berkshire's December 1 official release confirmed Warren Buffett died aged 96. Greg Abel already runs the business; AP reports cash reserves above $375 billion. The question is how cash is deployed, not whether the CEO role is vacant. Buybacks, acquisitions and insurance underwriting deserve scrutiny."
+        ]
+      },
+      {
+        "heading": "Market divergence",
+        "paragraphs": [
+          "December 2 closing changes: Dow +0.63%, Nasdaq -0.45%, S&P -0.04%, Russell +0.55%. Nvidia fell 3.16%, Micron 1.65%; Visa rose 1.92% and Lilly 2.44% according to Portfolio Terminal. The Dow-Nasdaq gap was 1.08 percentage points. This is consistent with rotation but does not prove fund flows."
+        ]
+      },
+      {
+        "heading": "AI economics",
+        "paragraphs": [
+          "Reuters reported Snowflake raised annual product revenue guidance and expanded its five-year Azure commitment, with shares rising 8% after hours. A supplier's revenue is a customer's expense; monitor incremental gross profit, cash conversion and contractual commitments rather than treating every cloud deal as net new industry profit."
+        ]
+      },
+      {
+        "heading": "Rates and credit",
+        "paragraphs": [
+          "ADP reported 76,000 additional private jobs in November according to Reuters. Its economist poll expects a December 9 hike and another in Q1. The 10-year yield was 5.076% at the December 2 close, up 2.2 basis points per Portfolio Terminal. WSJ reported weakness in AI-linked corporate bonds; no verified spread level. A higher discount rate raises the hurdle for capex."
+        ]
+      },
+      {
+        "heading": "Copper and energy",
+        "paragraphs": [
+          "UOB's December 3 07:58 Singapore indicative snapshot: LME cash copper $12,255/t, flat daily, +5.5% over five days, -2.7% YTD; Brent $95.33 (+0.6%, +54% YTD), WTI $86.99 (+0.7%, +50.1% YTD), gold futures $3,651.9 (+1.4%, -16.7% YTD). ScrapMonster on December 2 cited December 1 exchange stocks: COMEX 731,914 tonnes and US LME 274,200. Regional stock concentration is not global scarcity. Reuters reports US fuel inventories increased more than expected, offsetting shipping risk."
+        ]
+      },
+      {
+        "heading": "Unusual-event radar",
+        "paragraphs": [
+          "December 2 close: IBIT $33.72 (-1.37%), GLD $335.46 (+1.46%), DXY 104.85 (+0.12%) per Portfolio Terminal. These ETF prices are not spot prices or flows. No independently verified new SHFE inventory, cryptographic breakthrough, exchange-hours change or ETF flow totals in this run; earlier Anthropic research is not evidence of a Bitcoin breach."
+        ]
+      }
+    ],
+    "market_map": [
+      "S&P 500: 7,401.26; day -0.04%; YTD +8.12%; 1 year +8.37%",
+      "Dow: 51,257.32; day +0.63%; YTD +6.65%; 1 year +7.97%",
+      "Nasdaq: 24,689.01; day -0.45%; YTD +6.23%; 1 year +5.45%",
+      "Russell 2000: 2,781.24; day +0.55%; YTD +12.06%; 1 year +12.83%"
+    ],
+    "catalysts": {
+      "24 hours": [
+        "Nvidia regulatory developments and Snowflake cash-flow implications"
+      ],
+      "7 days": [
+        "December 4 payrolls; December 9 Fed; verify extended-hours launch"
+      ],
+      "30 days": [
+        "Berkshire capital allocation, copper tariff policy and credit spreads"
+      ]
+    },
+    "contrarian": {
+      "consensus": "AI growth supports valuations.",
+      "why_right": "Higher software revenue can validate infrastructure spending.",
+      "why_wrong": "Contractual spending and expensive funding can absorb incremental returns.",
+      "falsifiers": [
+        "Improving free cash flow and narrowing credit spreads despite rising capex."
+      ]
+    },
+    "bottom_line": "Capital discipline, not thematic exposure alone, is the test.",
+    "disclaimer": "Research only; not a financial advisor. Secondary data and indicative quotes are identified.",
+    "sources": [
+      {
+        "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+        "title": "Berkshire — official announcement"
+      },
+      {
+        "url": "https://apnews.com/article/62e92ff252bafc006a980469b9a9f0ab",
+        "title": "AP — succession"
+      },
+      {
+        "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+        "title": "Reuters — Wall Street"
+      },
+      {
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-2-2026",
+        "title": "Portfolio Terminal — closing data"
+      },
+      {
+        "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+        "title": "Reuters — Fed poll"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "title": "Reuters — global markets"
+      },
+      {
+        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+        "title": "Reuters — Snowflake"
+      },
+      {
+        "url": "https://www.uobgroup.com/assets/web-resources/research/pdf/MO_261203.pdf",
+        "title": "UOB — commodity snapshot"
+      },
+      {
+        "url": "https://www.scrapmonster.com/news/copper/copper-rebounds-after-15-november-selloff-2026-12-2/100615",
+        "title": "ScrapMonster — copper inventories"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
+        "title": "Reuters — oil"
+      },
+      {
+        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
+        "title": "WSJ — credit and stocks"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,401.26",
+          "change": "-0.04%",
+          "asof": "2026-12-02",
+          "note": "Regular close"
+        },
+        {
+          "label": "Dow",
+          "value": "51,257.32",
+          "change": "+0.63%",
+          "asof": "2026-12-02",
+          "note": "Regular close"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,689.01",
+          "change": "-0.45%",
+          "asof": "2026-12-02",
+          "note": "Regular close"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,781.24",
+          "change": "+0.55%",
+          "asof": "2026-12-02",
+          "note": "Regular close"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Index daily changes",
+          "unit": "%",
+          "asof": "2026-12-02",
+          "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-2-2026",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": -0.04,
+              "display": "-0.04%"
+            },
+            {
+              "label": "Dow",
+              "value": 0.63,
+              "display": "+0.63%"
+            },
+            {
+              "label": "Nasdaq",
+              "value": -0.45,
+              "display": "-0.45%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 0.55,
+              "display": "+0.55%"
+            }
+          ],
+          "note": "Regular close"
+        },
+        {
+          "title": "Copper inventory in US exchange warehouses",
+          "unit": "tonnes",
+          "asof": "2026-12-01",
+          "source_url": "https://www.scrapmonster.com/news/copper/copper-rebounds-after-15-november-selloff-2026-12-2/100615",
+          "items": [
+            {
+              "label": "COMEX",
+              "value": 731914,
+              "display": "731,914"
+            },
+            {
+              "label": "LME US",
+              "value": 274200,
+              "display": "274,200"
+            }
+          ],
+          "note": "Reported December 2; not global inventory"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-02",
     "date": "2026-12-02",
     "title": "The rally meets the oil barrel: supply risk returns as Treasury yields cross 5%",
