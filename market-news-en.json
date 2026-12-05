@@ -1,178 +1,177 @@
 [
   {
-    "id": "2026-12-04",
-    "date": "2026-12-04",
-    "title": "Encryption becomes a capital-spending shock as copper exposes regional scarcity",
+    "id": "2026-12-05",
+    "date": "2026-12-05",
+    "title": "Weak jobs, weaker AI: cheaper capital cannot rescue every growth thesis",
     "summary": {
-      "changed": "US agencies and technology firms accelerate cryptographic migration; crypto sells off.",
-      "missed": "Security migration is a potential capital expense, not proof of a broken blockchain.",
-      "watch": "Jobs, Treasury yields, regional copper premiums and migration budgets."
+      "changed": "Payrolls fell unexpectedly; technology stocks led Friday losses.",
+      "missed": "Copper's cash discount widened while crypto ETF outflows slowed.",
+      "watch": "Fed, AI returns, exchange launch and regional metal premiums."
     },
     "sections": [
       {
-        "heading": "Encryption: risk becomes policy",
+        "heading": "Jobs and rates",
         "paragraphs": [
-          "In a December 2 joint statement, NSA, CISA and ONCD called for accelerated cryptographic infrastructure upgrades while assessing that recent AI advances do not constitute an immediate widespread threat. Reuters reported a parallel call on December 3 from technology firms including Anthropic, OpenAI and Microsoft. Bitcoin traded near $56,000, down more than 5%, and ether near $1,568 at the reporting snapshot, not closing prices. No practical Bitcoin break has been demonstrated. Migration may increase security spending, but not every cybersecurity vendor sells cryptographic migration products."
+          "Reuters reported November payrolls fell 6,000 versus a forecast gain of 90,000, a 96,000 shortfall. October was revised to 144,000; earlier months were revised down by a combined 78,000. The dollar and Treasury yields weakened, yet a December rate increase remained priced in at the Reuters snapshot. Exact yields and FX levels were not independently verified. The combination creates a risk of weaker earnings before monetary relief."
         ]
       },
       {
-        "heading": "Copper: local scarcity is not global scarcity",
+        "heading": "Equities",
         "paragraphs": [
-          "Westmetall reports December 3 LME official cash copper at $12,276.50 per tonne versus $12,296.50 the prior day (-0.16%); three-month copper at $12,322, a $45.50 premium to cash. LME stocks fell from 352,375 to 347,525 tonnes (-1.38%). SMM reported high Shanghai physical premiums and low local inventories this morning, alongside production cuts at some processors. The contrast between London's curve and Chinese scarcity warrants investigating regional arbitrage and tariffs, not inferring global scarcity. No new COMEX figure was verified."
+          "AP reported Friday losses concentrated in AI shares, with Nvidia a major drag. Russell 2000 fell only 0.2% versus Nasdaq's 2.4%, a 2.2 percentage-point relative gap. This is relative performance, not proof of capital rotation. The Nasdaq still gained 0.2% over the week. Falling yields alongside falling growth shares suggest earnings and capital-spending concerns may outweigh discount-rate relief."
         ]
       },
       {
-        "heading": "Bonds: the cost of capital",
+        "heading": "Copper and industrial metals",
         "paragraphs": [
-          "US Treasury published December 3 par yields of 4.86% for two years, 5.08% for ten years and 5.42% for thirty years. The ten-year yield rose one basis point daily and 89 basis points since January 2 (4.19%). The 10–2 spread is 22 bp. The upcoming jobs report tests rate pricing; no result should be reported before release. High rates raise the return hurdle for AI investment and security migration."
+          "LME official cash ask fell from $12,276.50 to $12,106.50 per tonne on December 4 (-1.38%). Three-month ask fell from $12,322 to $12,175; its premium to cash widened from $45.50 to $68.50. Aluminium cash ask rose from $2,910.50 to $2,997.50 (+2.99%), while tin fell from $43,000 to $41,700 (-3.02%). These are official reference prices, not closing quotes. Divergence warrants investigation of physical availability rather than assuming a uniform demand shock. New COMEX/SHFE stocks and regional premiums were not verified."
         ]
       },
       {
-        "heading": "Equities and energy",
+        "heading": "Crypto and flows",
         "paragraphs": [
-          "AP reported a mixed December 3 close following Nvidia volatility around its CEO's Senate testimony. Reuters reported weaker oil and a stronger dollar. Exact oil and FX quotes were not verified here. ETF flows cannot be inferred from stock or fund prices. Credit spreads, fund flows and new changes to the extended-hours launch schedule were not verified."
+          "Decrypt's snapshots agree on December 3 spot Bitcoin ETF net outflows of $715.6 million, but differ on December 4 ($3.5–7.3 million outflow); treat Friday as provisional. December 1–3 combined outflows were $839.8 million. Reuters reported security fears on December 3; no practical Bitcoin break was demonstrated. Slower redemptions do not establish a recovery. No fresh verified BTC/ETH quote or new cryptographic breakthrough."
+        ]
+      },
+      {
+        "heading": "Weekend radar",
+        "paragraphs": [
+          "AP reported lower oil prices; exact energy prices, credit spreads, broad equity ETF flows, company filings and final exchange-hours readiness were not verified. Do not assume the planned 23/5 launch is confirmed. No fresh independent verification of geopolitical developments."
         ]
       }
     ],
     "market_map": [
-      "S&P 500: 7,405.98; daily +0.1%; YTD +8.2%",
-      "Nasdaq: 24,773.02; daily +0.3%; YTD +6.6%",
-      "Dow: 51,156.87; daily -0.2%; YTD +6.4%",
-      "Russell 2000: 2,778.70; daily -0.1%; YTD +12.0%"
+      "S&P 500: 7,297.07; daily -1.5%; YTD +6.6%",
+      "Nasdaq: 24,186.78; daily -2.4%; YTD +4.1%",
+      "Dow: 50,760.79; daily -0.8%; YTD +5.6%",
+      "Russell 2000: 2,772.90; daily -0.2%; YTD +11.7%"
     ],
     "catalysts": {
       "24 hours": [
-        "US jobs report; crypto and cybersecurity reaction"
+        "Verify exchange launch readiness"
       ],
       "7 days": [
-        "Fed decision; verify exchange-hours launch"
+        "Fed decision and AI spending disclosures"
       ],
       "30 days": [
-        "Security migration budgets, copper regional spreads and credit"
+        "Copper physical premiums and security migration budgets"
       ]
     },
     "contrarian": {
-      "consensus": "Security stocks benefit from accelerated migration.",
-      "why_right": "New compliance and inventory work may expand demand.",
-      "why_wrong": "Existing contracts or open standards may absorb spending; high rates constrain budgets.",
+      "consensus": "Weak jobs will eventually ease rate pressure.",
+      "why_right": "Lower yields reduce discount rates.",
+      "why_wrong": "Earnings weakness or sticky inflation could outweigh valuation relief.",
       "falsifiers": [
-        "No incremental bookings or migration budgets in subsequent disclosures."
+        "Improving earnings guidance and broader market participation."
       ]
     },
-    "bottom_line": "Track actual spending and physical spreads, not fear alone.",
-    "disclaimer": "Research only; I am not a financial advisor. Missing data are explicitly identified.",
+    "bottom_line": "Watch earnings revisions, not just rates; distinguish local physical scarcity from global demand.",
+    "disclaimer": "Research only; not investment advice. Coverage is partial.",
     "sources": [
       {
-        "title": "NSA / CISA / ONCD",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        "title": "AP — December 4 close",
+        "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
       },
       {
-        "title": "Reuters — encryption",
-        "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        "title": "Reuters — payrolls and dollar",
+        "url": "https://www.marketscreener.com/news/dollar-drops-after-jobs-report-but-set-for-weekly-gain-ce7851d2df89fe27"
       },
       {
-        "title": "Reuters — crypto",
+        "title": "LME — December 4 official prices",
+        "url": "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784"
+      },
+      {
+        "title": "LME — December 3 official prices",
+        "url": "https://www.lme.com/en/market-data/reports-and-data/lme-official-prices"
+      },
+      {
+        "title": "Decrypt — ETF flows",
+        "url": "https://decrypt.co/"
+      },
+      {
+        "title": "Reuters — crypto security",
         "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
-      },
-      {
-        "title": "AP — closing indices",
-        "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
-      },
-      {
-        "title": "US Treasury",
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=2026&type=daily_treasury_yield_curve"
-      },
-      {
-        "title": "Westmetall — LME official prices and stocks",
-        "url": "https://www.westmetall.com/de/markdaten.php/en/markdaten.php?action=table&field=LME_Cu_cash"
-      },
-      {
-        "title": "SMM — China physical market",
-        "url": "https://news.metal.com/newscontent/L2B2JNAZ23AJ3FMMG2BAPIYKNHEDFOEI22KVPOQ-import-supply-remains-tight-shanghai-spot-premiums-stabilize-at-highs-smm-copper-morning-meeting-summary"
-      },
-      {
-        "title": "Reuters — global markets",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
-      },
-      {
-        "title": "Reuters — copper stocks",
-        "url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/"
       }
     ],
     "visuals": {
       "cards": [
         {
           "label": "S&P 500",
-          "value": "7,405.98",
-          "change": "+0.1%",
-          "asof": "2026-12-03",
-          "note": "Regular close; AP rounded change"
+          "value": "7,297.07",
+          "change": "-1.5%",
+          "asof": "2026-12-04",
+          "note": "Regular close; rounded daily change"
         },
         {
           "label": "Nasdaq",
-          "value": "24,773.02",
-          "change": "+0.3%",
-          "asof": "2026-12-03",
-          "note": "Regular close; AP rounded change"
+          "value": "24,186.78",
+          "change": "-2.4%",
+          "asof": "2026-12-04",
+          "note": "Regular close; rounded daily change"
         },
         {
           "label": "Dow",
-          "value": "51,156.87",
-          "change": "-0.2%",
-          "asof": "2026-12-03",
-          "note": "Regular close; AP rounded change"
+          "value": "50,760.79",
+          "change": "-0.8%",
+          "asof": "2026-12-04",
+          "note": "Regular close; rounded daily change"
         },
         {
           "label": "Russell 2000",
-          "value": "2,778.70",
-          "change": "-0.1%",
-          "asof": "2026-12-03",
-          "note": "Regular close; AP rounded change"
+          "value": "2,772.90",
+          "change": "-0.2%",
+          "asof": "2026-12-04",
+          "note": "Regular close; rounded daily change"
         }
       ],
       "charts": [
         {
-          "title": "Treasury par yields",
+          "title": "Friday index returns",
           "unit": "%",
-          "asof": "2026-12-03",
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=2026&type=daily_treasury_yield_curve",
+          "asof": "2026-12-04",
+          "source_url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
           "items": [
             {
-              "label": "2Y",
-              "value": 4.86,
-              "display": "4.86%"
+              "label": "S&P 500",
+              "value": -1.5,
+              "display": "-1.5%"
             },
             {
-              "label": "10Y",
-              "value": 5.08,
-              "display": "5.08%"
+              "label": "Nasdaq",
+              "value": -2.4,
+              "display": "-2.4%"
             },
             {
-              "label": "30Y",
-              "value": 5.42,
-              "display": "5.42%"
+              "label": "Dow",
+              "value": -0.8,
+              "display": "-0.8%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": -0.2,
+              "display": "-0.2%"
             }
           ],
-          "note": "Official daily par yields"
+          "note": "Regular close"
         },
         {
-          "title": "LME copper inventories",
-          "unit": "tonnes",
-          "asof": "2026-12-03",
-          "source_url": "https://www.westmetall.com/de/markdaten.php/en/markdaten.php?action=table&field=LME_Cu_cash",
+          "title": "LME copper three-month premium to cash",
+          "unit": "USD/tonne",
+          "asof": "2026-12-04",
+          "source_url": "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
           "items": [
             {
-              "label": "02.12",
-              "value": 352375,
-              "display": "352,375"
+              "label": "03.12",
+              "value": 45.5,
+              "display": "$45.50"
             },
             {
-              "label": "03.12",
-              "value": 347525,
-              "display": "347,525"
+              "label": "04.12",
+              "value": 68.5,
+              "display": "$68.50"
             }
           ],
-          "note": "Exchange stocks, not global inventories"
+          "note": "Official ask prices; prior day source in article"
         }
       ]
     }

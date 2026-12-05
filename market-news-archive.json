@@ -1,5 +1,183 @@
 [
   {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "title": "הצפנה הופכת לזעזוע השקעות: הקריפטו נופל והנחושת חושפת מחסור אזורי",
+    "summary": {
+      "changed": "רשויות ארה״ב וחברות טכנולוגיה מאיצות מעבר הצפנה; הקריפטו יורד.",
+      "missed": "הגירת הצפנה היא הוצאה אפשרית, לא הוכחה לפריצת בלוקצ׳יין.",
+      "watch": "תעסוקה, תשואות אג״ח, פרמיות נחושת ותקציבי הגירה."
+    },
+    "sections": [
+      {
+        "heading": "הצפנה: הסיכון הופך למדיניות",
+        "paragraphs": [
+          "בהודעה משותפת מ-2 בדצמבר NSA, CISA ו-ONCD קבעו שהתקדמות AI מחייבת האצת שדרוג תשתיות הצפנה, אך אינה מהווה לפי הערכתם איום מיידי ונרחב. Reuters דיווחה ב-3 בדצמבר על קריאה מקבילה מצד חברות טכנולוגיה ובהן Anthropic, OpenAI ומיקרוסופט. ביטקוין נסחר סביב 56 אלף דולר, ירידה של יותר מ-5%, ואתר סביב 1,568 דולר בנקודת הדיווח, לא שערי סגירה. אין הוכחה לפריצה מעשית לביטקוין. מעבר לתקנים חדשים עשוי להגדיל הוצאות אבטחה, אך לא כל ספק סייבר מוכר פתרונות הגירה קריפטוגרפית."
+        ]
+      },
+      {
+        "heading": "נחושת: מחסור מקומי אינו מחסור עולמי",
+        "paragraphs": [
+          "Westmetall מציג ל-3 בדצמבר מחיר LME רשמי במזומן 12,276.50 דולר לטונה לעומת 12,296.50 יום קודם (-0.16%); שלושה חודשים 12,322 דולר, פרמיה של 45.50 דולר על המזומן. מלאי LME ירד מ-352,375 ל-347,525 טונות (-1.38%). SMM דיווח הבוקר על פרמיות פיזיות גבוהות בשנגחאי ומלאי מקומי נמוך, לצד צמצום ייצור בחלק ממפעלי העיבוד. הפער בין עקום לונדון למחסור בסין מצדיק בדיקת ארביטראז' אזורי ומכסים, ולא מסקנה על מחסור עולמי. נתון COMEX חדש לא אומת."
+        ]
+      },
+      {
+        "heading": "אג״ח: מחיר ההון",
+        "paragraphs": [
+          "משרד האוצר האמריקאי פרסם ל-3 בדצמבר תשואות 2 שנים 4.86%, 10 שנים 5.08% ו-30 שנים 5.42%. תשואת 10 שנים עלתה בנקודת בסיס ביום וב-89 נקודות בסיס מאז 2 בינואר (4.19%). פער 10–2 שנים 22 נ״ב. דוח התעסוקה הקרוב הוא מבחן לתמחור הריבית; אין להציג תוצאה לפני פרסומה. ריבית גבוהה מגדילה את רף התשואה הנדרש מהשקעות AI והגירה לאבטחה חדשה."
+        ]
+      },
+      {
+        "heading": "מניות ואנרגיה",
+        "paragraphs": [
+          "AP דיווחה על סגירה מעורבת ב-3 בדצמבר, לאחר תנודתיות באנבידיה סביב עדות המנכ״ל בסנאט. Reuters דיווחה על ירידת נפט והתחזקות הדולר. אין שערי נפט ומט״ח מדויקים מאומתים כאן. אין להסיק זרימות ETF ממחירי מניות או קרנות. לא אומתו מרווחי אשראי, זרימות קרנות או שינוי חדש בלוח השקת המסחר המורחב."
+        ]
+      }
+    ],
+    "market_map": [
+      "S&P 500: 7,405.98; יומי +0.1%; YTD +8.2%",
+      "Nasdaq: 24,773.02; יומי +0.3%; YTD +6.6%",
+      "Dow: 51,156.87; יומי -0.2%; YTD +6.4%",
+      "Russell 2000: 2,778.70; יומי -0.1%; YTD +12.0%"
+    ],
+    "catalysts": {
+      "24 שעות": [
+        "דוח תעסוקה ותגובת קריפטו וסייבר"
+      ],
+      "7 ימים": [
+        "החלטת הפד; אימות השקת שעות מסחר"
+      ],
+      "30 ימים": [
+        "תקציבי הגירת הצפנה, פערי נחושת ואשראי"
+      ]
+    },
+    "contrarian": {
+      "consensus": "מניות סייבר נהנות מהאצת ההגירה.",
+      "why_right": "דרישות תאימות ומיפוי מערכות עשויות להגדיל ביקוש.",
+      "why_wrong": "חוזים קיימים או תקנים פתוחים עשויים לספוג את ההוצאה; ריבית גבוהה מגבילה תקציבים.",
+      "falsifiers": [
+        "אין גידול בהזמנות או בתקציבי הגירה בדיווחים הבאים."
+      ]
+    },
+    "bottom_line": "יש לעקוב אחר הוצאות בפועל ופערים פיזיים, לא פחד בלבד.",
+    "disclaimer": "מחקר בלבד; איני יועץ השקעות. נתונים חסרים מסומנים.",
+    "sources": [
+      {
+        "title": "NSA / CISA / ONCD",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+      },
+      {
+        "title": "Reuters — encryption",
+        "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+      },
+      {
+        "title": "Reuters — crypto",
+        "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+      },
+      {
+        "title": "AP — closing indices",
+        "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+      },
+      {
+        "title": "US Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=2026&type=daily_treasury_yield_curve"
+      },
+      {
+        "title": "Westmetall — LME official prices and stocks",
+        "url": "https://www.westmetall.com/de/markdaten.php/en/markdaten.php?action=table&field=LME_Cu_cash"
+      },
+      {
+        "title": "SMM — China physical market",
+        "url": "https://news.metal.com/newscontent/L2B2JNAZ23AJ3FMMG2BAPIYKNHEDFOEI22KVPOQ-import-supply-remains-tight-shanghai-spot-premiums-stabilize-at-highs-smm-copper-morning-meeting-summary"
+      },
+      {
+        "title": "Reuters — global markets",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+      },
+      {
+        "title": "Reuters — copper stocks",
+        "url": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,405.98",
+          "change": "+0.1%",
+          "asof": "2026-12-03",
+          "note": "סגירה רגילה; שינוי מעוגל לפי AP"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,773.02",
+          "change": "+0.3%",
+          "asof": "2026-12-03",
+          "note": "סגירה רגילה; שינוי מעוגל לפי AP"
+        },
+        {
+          "label": "Dow",
+          "value": "51,156.87",
+          "change": "-0.2%",
+          "asof": "2026-12-03",
+          "note": "סגירה רגילה; שינוי מעוגל לפי AP"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,778.70",
+          "change": "-0.1%",
+          "asof": "2026-12-03",
+          "note": "סגירה רגילה; שינוי מעוגל לפי AP"
+        }
+      ],
+      "charts": [
+        {
+          "title": "עקום תשואות אג״ח ארה״ב",
+          "unit": "%",
+          "asof": "2026-12-03",
+          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=2026&type=daily_treasury_yield_curve",
+          "items": [
+            {
+              "label": "2Y",
+              "value": 4.86,
+              "display": "4.86%"
+            },
+            {
+              "label": "10Y",
+              "value": 5.08,
+              "display": "5.08%"
+            },
+            {
+              "label": "30Y",
+              "value": 5.42,
+              "display": "5.42%"
+            }
+          ],
+          "note": "תשואות יומיות רשמיות"
+        },
+        {
+          "title": "מלאי נחושת LME",
+          "unit": "טונות",
+          "asof": "2026-12-03",
+          "source_url": "https://www.westmetall.com/de/markdaten.php/en/markdaten.php?action=table&field=LME_Cu_cash",
+          "items": [
+            {
+              "label": "02.12",
+              "value": 352375,
+              "display": "352,375"
+            },
+            {
+              "label": "03.12",
+              "value": 347525,
+              "display": "347,525"
+            }
+          ],
+          "note": "מלאי בורסה, לא מלאי עולמי"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-03",
     "date": "2026-12-03",
     "title": "אחרי באפט: משמעת ההון חוזרת למרכז הבמה כשהראלי ב-AI מתפצל",
