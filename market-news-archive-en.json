@@ -1,5 +1,141 @@
 [
   {
+    "id": "2026-12-06",
+    "date": "2026-12-06",
+    "title": "The overnight market arrives: more trading hours, not necessarily more liquidity",
+    "summary": {
+      "changed": "Nasdaq confirmed tonight's scheduled launch in its December 4 trader alert.",
+      "missed": "Friday's AI selloff also reflected filing and revenue concerns, not only rates.",
+      "watch": "Overnight spreads, broker access, Nvidia filing and Fed decision."
+    },
+    "sections": [
+      {
+        "heading": "Market structure",
+        "paragraphs": [
+          "Nasdaq's December 4 notice confirms a scheduled start at 9 pm New York time on Sunday December 6, or 4 am Monday in Israel. The daily pause is 8–9 pm ET (3–4 am Israel); the regular session remains 9:30 am–4 pm ET (16:30–23:00 Israel). The issuer FAQ describes 20% static overnight price bands and unchanged official closing auction. Broker access and actual launch have not yet been verified. Longer access can distribute news reactions but thin order books may increase execution costs; compare spreads and depth rather than hours alone."
+        ]
+      },
+      {
+        "heading": "Friday's missing catalyst",
+        "paragraphs": [
+          "Reuters linked the December 4 selloff to a report of a possible Nvidia quarterly filing delay and a separate report of OpenAI revenue below internal targets. Neither underlying corporate disclosure was independently verified here. A reporting-control risk and a demand risk are distinct from a discount-rate shock. Reuters quoted the two-year yield at 4.802% and ten-year at 5.014%, down 5.98 and 6.23 basis points respectively; these are market snapshots, not official Treasury fixes."
+        ]
+      },
+      {
+        "heading": "Energy and currency",
+        "paragraphs": [
+          "Reuters quoted WTI at $83.19 and Brent at $91.62, down 1.39% and 1.42%, alongside a dollar index of 104.92 (-0.16%). These are Friday reporting snapshots, not Sunday prices. Lower oil may ease inflation but may also signal weak demand. Reuters also covered a groundbreaking for TSMC's Arizona expansion; no new spending amount was verified."
+        ]
+      },
+      {
+        "heading": "Copper, crypto and credit",
+        "paragraphs": [
+          "No new verified copper inventory, regional premium, ETF flow, credit spread or weekend cryptocurrency quote was obtained. Friday's copper contango discussed yesterday is not proof of global oversupply. Reuters reported bitcoin below $50,000 on Friday amid encryption concerns; this is not evidence of a practical cryptographic break. No new scientific breakthrough was verified."
+        ]
+      }
+    ],
+    "market_map": [
+      "Friday Reuters: S&P 500 -1.47%; Nasdaq -2.37%; Dow -0.77%",
+      "2Y 4.802%; 10Y 5.014%",
+      "WTI $83.19; Brent $91.62; DXY 104.92"
+    ],
+    "catalysts": {
+      "24 hours": [
+        "Scheduled overnight launch; verify actual trades"
+      ],
+      "7 days": [
+        "Fed December 8–9; Nvidia filing"
+      ],
+      "30 days": [
+        "Overnight liquidity and AI spending"
+      ]
+    },
+    "contrarian": {
+      "consensus": "Longer hours improve access.",
+      "why_right": "News can be priced earlier.",
+      "why_wrong": "Thin liquidity may increase spreads and volatility.",
+      "falsifiers": [
+        "Sustained overnight depth and competitive spreads."
+      ]
+    },
+    "bottom_line": "Separate execution access from execution quality and AI demand from reporting risk.",
+    "disclaimer": "Research only; coverage partial; annual changes not reverified.",
+    "sources": [
+      {
+        "title": "Nasdaq trader alert, December 4",
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+      },
+      {
+        "title": "Nasdaq issuer FAQ",
+        "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
+      },
+      {
+        "title": "Reuters, December 4 global markets",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      },
+      {
+        "title": "Reuters — TSMC Arizona",
+        "url": "https://www.reuters.com/video/watch/idRW343604122026RP1/"
+      },
+      {
+        "title": "Federal Register, November 30",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24300.htm"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "Nasdaq 23/5",
+          "value": "23 hours",
+          "asof": "2026-12-06",
+          "note": "Scheduled, not yet live"
+        },
+        {
+          "label": "US 10Y",
+          "value": "5.014%",
+          "change": "-6.23 bp",
+          "asof": "2026-12-04",
+          "note": "Reuters market snapshot"
+        },
+        {
+          "label": "Brent",
+          "value": "$91.62",
+          "change": "-1.42%",
+          "asof": "2026-12-04",
+          "note": "Reuters snapshot"
+        },
+        {
+          "label": "DXY",
+          "value": "104.92",
+          "change": "-0.16%",
+          "asof": "2026-12-04",
+          "note": "Reuters snapshot"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Exchange trading hours before and after",
+          "unit": "hours",
+          "asof": "2026-12-06",
+          "source_url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+          "items": [
+            {
+              "label": "Before",
+              "value": 16,
+              "display": "16"
+            },
+            {
+              "label": "After (planned)",
+              "value": 23,
+              "display": "23"
+            }
+          ],
+          "note": "Includes extended sessions; regular session unchanged."
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-05",
     "date": "2026-12-05",
     "title": "Weak jobs, weaker AI: cheaper capital cannot rescue every growth thesis",
