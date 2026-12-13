@@ -1,5 +1,179 @@
 [
   {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "A narrow rebound before the Fed: copper rises while chip confidence remains fragile",
+    "summary": {
+      "changed": "Large-cap indices recovered December 8 while small caps fell; copper rose.",
+      "missed": "Microsoft alone contributed about 46% of the net S&P gain, according to a secondary attribution source.",
+      "watch": "Fed guidance, Nvidia filing, regional copper premiums."
+    },
+    "sections": [
+      {
+        "heading": "A narrow recovery",
+        "paragraphs": [
+          "AP reported a 0.5% S&P gain, 0.8% Nasdaq gain and 0.3% Russell decline on December 8. The latter still leads year to date at 9.5% versus Nasdaq's 3.4%. Portfolio Terminal attributes 15.8 of the S&P's 34.54-point gain to Microsoft (45.7%); Nvidia fell 0.77%, Cisco rose 5.76%. Index gains are not proof of broad inflows."
+        ]
+      },
+      {
+        "heading": "Two catalysts today",
+        "paragraphs": [
+          "Reuters reports a Wednesday Nvidia filing deadline after a delay; the SEC filing itself was not independently verified. Investopedia reported 95% implied odds of a quarter-point Fed hike on Tuesday morning, not a live probability. Guidance matters more than a fully priced move; a filing could resolve uncertainty without resolving demand concerns."
+        ]
+      },
+      {
+        "heading": "Copper and regional scarcity",
+        "paragraphs": [
+          "CEO Economy reported copper futures at $5.59/lb, up 2.16% on December 8. Business Recorder reported tight Chinese supply. Contract and regional inventory details were not independently verified; local scarcity does not establish a global shortage. Monitor COMEX/LME spreads, SHFE stocks and physical premiums before inferring a durable shortage."
+        ]
+      },
+      {
+        "heading": "Rates, energy and currencies",
+        "paragraphs": [
+          "Strong Tower reported 10-year Treasury yield 5.01% unchanged, WTI settlement $82.28 (+0.85%), gold settlement $3,783.60 (-0.03%), dollar index 104.74 (+0.10%). These are secondary-source observations, not independently verified official fixes. Higher energy prices may complicate disinflation; weaker demand could reverse them."
+        ]
+      },
+      {
+        "heading": "Crypto and gold",
+        "paragraphs": [
+          "Investopedia quoted bitcoin just below $48,000 Tuesday morning. Reuters discussed encryption concerns on December 4, updated December 7; no practical Bitcoin break was verified. A secondary report says China's central bank extended gold purchases to 25 months; official reserve release not independently checked. ETF flows, credit spreads, overnight exchange execution statistics and new scientific findings remain unverified."
+        ]
+      }
+    ],
+    "market_map": [
+      "S&P 500 7,257.08 (+0.5%; YTD +6%)",
+      "Nasdaq 24,026.10 (+0.8%; YTD +3.4%)",
+      "Dow 50,738.80 (+0.6%; YTD +5.6%)",
+      "Russell 2000 2,716.49 (-0.3%; YTD +9.5%)"
+    ],
+    "catalysts": {
+      "24 hours": [
+        "Fed decision; reported Nvidia deadline"
+      ],
+      "7 days": [
+        "Copper inventories and earnings"
+      ],
+      "30 days": [
+        "AI capital spending and credit spreads"
+      ]
+    },
+    "contrarian": {
+      "consensus": "Tech rebound signals stabilization.",
+      "why_right": "Large software firms can monetize existing infrastructure.",
+      "why_wrong": "Concentrated index gains can hide weak breadth and financing pressure.",
+      "falsifiers": [
+        "Sustained broad participation, stronger orders and cash flow."
+      ]
+    },
+    "bottom_line": "Watch breadth, cash flow and regional physical copper indicators, not just index direction.",
+    "disclaimer": "Research only. Coverage partial; primary-source verification, trailing 12-month returns and December 7–8 archive recovery not completed.",
+    "sources": [
+      {
+        "title": "AP — December 8 close",
+        "url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e"
+      },
+      {
+        "title": "Reuters — Fed and Nvidia",
+        "url": "https://www.fidelity.com/news/article/international/202612080438RTRSNEWSCOMBINED_L6N47J0I6_1"
+      },
+      {
+        "title": "Reuters — intraday equities",
+        "url": "https://www.fidelity.com/news/article/us-markets/202612081215RTRSNEWSCOMBINED_L4N47J162_1"
+      },
+      {
+        "title": "Portfolio Terminal — attribution",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
+      },
+      {
+        "title": "CEO Economy — copper",
+        "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-08"
+      },
+      {
+        "title": "Business Recorder — China copper",
+        "url": "https://www.investify.pk/news/100000164337/copper-rallies-on-tight-china-supply"
+      },
+      {
+        "title": "Strong Tower — cross asset",
+        "url": "https://strongtoweradvisors.net/market-commentary/2026-12-08"
+      },
+      {
+        "title": "Investopedia — Fed pricing",
+        "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715"
+      },
+      {
+        "title": "Reuters — cryptography discussion",
+        "url": "https://www.reuters.com/podcasts/reuters-morning-bid/bitcoins-openai-problem-2026-12-04/"
+      },
+      {
+        "title": "China gold reserves",
+        "url": "https://mugglehead.com/peoples-bank-of-china-gold-reserves-november-2026/"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,257.08",
+          "change": "+0.5%",
+          "asof": "2026-12-08",
+          "note": "Regular close, AP"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,026.10",
+          "change": "+0.8%",
+          "asof": "2026-12-08",
+          "note": "Regular close, AP"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,716.49",
+          "change": "-0.3%",
+          "asof": "2026-12-08",
+          "note": "Regular close, AP"
+        },
+        {
+          "label": "Dow",
+          "value": "50,738.80",
+          "change": "+0.6%",
+          "asof": "2026-12-08",
+          "note": "Regular close, AP"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Year-to-date index returns",
+          "unit": "%",
+          "asof": "2026-12-08",
+          "source_url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": 6,
+              "display": "6%"
+            },
+            {
+              "label": "Nasdaq",
+              "value": 3.4,
+              "display": "3.4%"
+            },
+            {
+              "label": "Dow",
+              "value": 5.6,
+              "display": "5.6%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 9.5,
+              "display": "9.5%"
+            }
+          ],
+          "note": "AP, rounded; not trailing 12 months"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-06",
     "date": "2026-12-06",
     "title": "The overnight market arrives: more trading hours, not necessarily more liquidity",

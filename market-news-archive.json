@@ -1,5 +1,179 @@
 [
   {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "ראלי צר לפני הפד: הנחושת עולה, אבל האמון בשבבים עדיין שברירי",
+    "summary": {
+      "changed": "מדדי המניות הגדולות התאוששו ב-8 בדצמבר בעוד הקטנות ירדו; הנחושת עלתה.",
+      "missed": "מיקרוסופט לבדה תרמה כ-46% מעליית S&P נטו לפי מקור ייחוס משני.",
+      "watch": "הכוונת הפד, דיווח אנבידיה ופרמיות נחושת אזוריות."
+    },
+    "sections": [
+      {
+        "heading": "התאוששות צרה",
+        "paragraphs": [
+          "AP דיווחה על עלייה של 0.5% ב-S&P ו-0.8% בנאסד״ק מול ירידה של 0.3% בראסל ב-8 בדצמבר. ראסל עדיין מוביל מתחילת השנה עם 9.5% מול 3.4% בנאסד״ק. לפי Portfolio Terminal מיקרוסופט תרמה 15.8 מתוך 34.54 נקודות העלייה ב-S&P (45.7%); אנבידיה ירדה 0.77% וסיסקו עלתה 5.76%. עליית מדד אינה ראיה לזרימות הון רחבות."
+        ]
+      },
+      {
+        "heading": "שני קטליזטורים היום",
+        "paragraphs": [
+          "Reuters דיווחה על מועד אחרון להגשת דוח אנבידיה ביום רביעי לאחר עיכוב; הדיווח עצמו ב-SEC לא אומת עצמאית. Investopedia דיווחה ביום שלישי בבוקר על הסתברות גלומה של 95% להעלאת ריבית ברבע נקודת אחוז, לא הסתברות חיה. הכוונת הפד חשובה מהחלטה מתומחרת; הגשת הדוח עשויה להפחית אי-ודאות בלי לפתור שאלות ביקוש."
+        ]
+      },
+      {
+        "heading": "נחושת ומחסור אזורי",
+        "paragraphs": [
+          "CEO Economy דיווח על חוזי נחושת ב-5.59 דולר לליברה, עלייה של 2.16% ב-8 בדצמבר. Business Recorder דיווח על היצע מוגבל בסין. פרטי החוזה והמלאים האזוריים לא אומתו עצמאית; מחסור מקומי אינו מוכיח מחסור עולמי. יש לעקוב אחר פערי COMEX/LME, מלאי SHFE ופרמיות פיזיות."
+        ]
+      },
+      {
+        "heading": "אג״ח, אנרגיה ומט״ח",
+        "paragraphs": [
+          "Strong Tower דיווח על תשואת עשר שנים 5.01% ללא שינוי, סליקת WTI ב-82.28 דולר (+0.85%), זהב ב-3,783.60 דולר (-0.03%) ומדד דולר 104.74 (+0.10%). אלו נתוני מקור משני ולא קיבועים רשמיים שאומתו עצמאית. אנרגיה יקרה עשויה להקשות על ירידת האינפלציה; ביקוש חלש עשוי להפוך את המגמה."
+        ]
+      },
+      {
+        "heading": "קריפטו וזהב",
+        "paragraphs": [
+          "Investopedia ציטטה ביטקוין מעט מתחת ל-48 אלף דולר ביום שלישי בבוקר. Reuters דנה בחששות הצפנה ב-4 בדצמבר ועדכנה ב-7 בדצמבר; לא אומתה פריצה מעשית לביטקוין. מקור משני דיווח על 25 חודשי רכישות זהב רצופים של הבנק המרכזי הסיני; הפרסום הרשמי לא נבדק עצמאית. זרימות ETF, מרווחי אשראי, נתוני ביצוע מסחר לילי ותגליות מדעיות חדשות לא אומתו."
+        ]
+      }
+    ],
+    "market_map": [
+      "S&P 500 7,257.08 (+0.5%; YTD +6%)",
+      "Nasdaq 24,026.10 (+0.8%; YTD +3.4%)",
+      "Dow 50,738.80 (+0.6%; YTD +5.6%)",
+      "Russell 2000 2,716.49 (-0.3%; YTD +9.5%)"
+    ],
+    "catalysts": {
+      "24 שעות": [
+        "החלטת הפד; מועד דיווח אנבידיה לפי Reuters"
+      ],
+      "7 ימים": [
+        "מלאי נחושת ודוחות"
+      ],
+      "30 ימים": [
+        "השקעות AI ומרווחי אשראי"
+      ]
+    },
+    "contrarian": {
+      "consensus": "התאוששות הטכנולוגיה מסמנת התייצבות.",
+      "why_right": "חברות תוכנה גדולות יכולות להפיק הכנסות מתשתיות קיימות.",
+      "why_wrong": "עלייה מרוכזת במדד עלולה להסתיר חולשה רוחבית ולחצי מימון.",
+      "falsifiers": [
+        "השתתפות רחבה ומתמשכת, שיפור בהזמנות ובתזרים."
+      ]
+    },
+    "bottom_line": "עקבו אחר רוחב השוק, תזרים ומדדי נחושת פיזיים אזוריים, לא רק כיוון המדד.",
+    "disclaimer": "מחקר בלבד. כיסוי חלקי; אימות מקורות ראשוניים, תשואות 12 חודשים ושחזור בריפי 7–8 בדצמבר לא הושלמו.",
+    "sources": [
+      {
+        "title": "AP — December 8 close",
+        "url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e"
+      },
+      {
+        "title": "Reuters — Fed and Nvidia",
+        "url": "https://www.fidelity.com/news/article/international/202612080438RTRSNEWSCOMBINED_L6N47J0I6_1"
+      },
+      {
+        "title": "Reuters — intraday equities",
+        "url": "https://www.fidelity.com/news/article/us-markets/202612081215RTRSNEWSCOMBINED_L4N47J162_1"
+      },
+      {
+        "title": "Portfolio Terminal — attribution",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
+      },
+      {
+        "title": "CEO Economy — copper",
+        "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-08"
+      },
+      {
+        "title": "Business Recorder — China copper",
+        "url": "https://www.investify.pk/news/100000164337/copper-rallies-on-tight-china-supply"
+      },
+      {
+        "title": "Strong Tower — cross asset",
+        "url": "https://strongtoweradvisors.net/market-commentary/2026-12-08"
+      },
+      {
+        "title": "Investopedia — Fed pricing",
+        "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715"
+      },
+      {
+        "title": "Reuters — cryptography discussion",
+        "url": "https://www.reuters.com/podcasts/reuters-morning-bid/bitcoins-openai-problem-2026-12-04/"
+      },
+      {
+        "title": "China gold reserves",
+        "url": "https://mugglehead.com/peoples-bank-of-china-gold-reserves-november-2026/"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,257.08",
+          "change": "+0.5%",
+          "asof": "2026-12-08",
+          "note": "סגירה רגילה, AP"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,026.10",
+          "change": "+0.8%",
+          "asof": "2026-12-08",
+          "note": "סגירה רגילה, AP"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,716.49",
+          "change": "-0.3%",
+          "asof": "2026-12-08",
+          "note": "סגירה רגילה, AP"
+        },
+        {
+          "label": "Dow",
+          "value": "50,738.80",
+          "change": "+0.6%",
+          "asof": "2026-12-08",
+          "note": "סגירה רגילה, AP"
+        }
+      ],
+      "charts": [
+        {
+          "title": "תשואות מדדים מתחילת השנה",
+          "unit": "%",
+          "asof": "2026-12-08",
+          "source_url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": 6,
+              "display": "6%"
+            },
+            {
+              "label": "Nasdaq",
+              "value": 3.4,
+              "display": "3.4%"
+            },
+            {
+              "label": "Dow",
+              "value": 5.6,
+              "display": "5.6%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 9.5,
+              "display": "9.5%"
+            }
+          ],
+          "note": "AP, מעוגל; לא תשואה ל-12 חודשים"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-06",
     "date": "2026-12-06",
     "title": "וול סטריט עוברת ללילה: יותר שעות מסחר אינן בהכרח יותר נזילות",
