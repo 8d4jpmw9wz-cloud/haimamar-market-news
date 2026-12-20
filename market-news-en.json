@@ -1,116 +1,132 @@
 [
   {
-    "id": "2026-12-13",
-    "date": "2026-12-13",
-    "title": "Oil offers relief, but small caps expose the cost of capital",
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "title": "Copper inventories challenge the shortage narrative as holiday inflation tests the AI rebound",
     "summary": {
-      "changed": "Friday's technology rebound followed a sharp weekly selloff; oil and yields fell.",
-      "missed": "The Russell 2000 lost more than Nasdaq over the week despite leading year to date.",
-      "watch": "Credit conditions, AI project financing and whether cheaper oil persists."
+      "changed": "Chinese copper inventories are rebuilding; US equities rebounded.",
+      "missed": "Regional premiums coexist with rising stocks.",
+      "watch": "December 23 PCE, GDP and credit conditions."
     },
     "sections": [
       {
-        "heading": "A rebound is not a recovery",
+        "heading": "Copper: regional tightness is not global scarcity",
         "paragraphs": [
-          "Friday restored only 19.6 of Thursday's 211.5 lost S&P points, about 9.3%. Small caps lost 4.57% over the week versus Nasdaq's 2.48%. The S&P remains 9.63% below its October 6 closing record. The secondary attribution source assigns Broadcom 15.5 points of Friday's net 19.6-point gain; Micron rose 6.62%. Concentration makes the rebound fragile."
+          "SMM reports LME copper stocks of 340,000 metric tons on December 16, up roughly 6,000 tons, mainly in New Orleans. COMEX held 817,000 short tons. Chinese market inventories tracked by SMM rose roughly 20,000 to 74,000 metric tons on December 17 despite a temporary Shanghai premium of $522 per ton. ADM reported LME contango. These measures are distinct and cannot simply be added. Regional stocks and arbitrage may explain disparities better than global scarcity. Industry sources, not independently verified exchange data."
         ]
       },
       {
-        "heading": "Oil and the discount rate",
+        "heading": "The holiday rate test",
         "paragraphs": [
-          "Reuters reported Brent down 6.25% and WTI down 6.06% on Friday; AP noted a four-month Brent low. Portfolio Terminal reported a 4.883% ten-year yield, down 4.6 basis points. Lower fuel costs could help airlines and consumers, but weaker oil demand would signal a different risk. The Fed raised rates Wednesday and signaled further tightening according to Reuters; cheaper energy does not automatically reverse policy."
+          "BEA confirms November PCE and the third GDP estimate for December 23 at 8:30 a.m. New York time. Reuters' poll expects 3.3% annual core PCE; AP reports expected annualized GDP growth of 4.3%. Reuters reports roughly 58 basis points of tightening priced for 2027. An upside surprise could compress growth multiples. Christmas liquidity may amplify moves."
         ]
       },
       {
-        "heading": "AI financing and market structure",
+        "heading": "Equity recovery versus cost of capital",
         "paragraphs": [
-          "Reuters linked recent weakness to AI financing concerns. A higher cost of capital can delay projects even when chip demand remains strong. Monitor actual cancellations and customer funding rather than assuming all suppliers share the same exposure. Reuters also reported the launch of extended trading this week; liquidity and execution quality remain unverified."
+          "At the December 18 close Nasdaq led weekly gains, while Micron fell 6.2% Friday despite beating estimates. AP reported the ten-year yield at 4.98% versus 4.99% Thursday and Brent near $90. Reuters reported the yen retreating to 161.68 per dollar after reaching 160.75. AI supplier profitability does not guarantee financing for every customer."
         ]
       },
       {
-        "heading": "Unverified radar",
+        "heading": "Risk radar",
         "paragraphs": [
-          "No independently verified fresh copper inventories, physical premiums, crypto prices or ETF flows, cryptographic breakthroughs, credit spreads or official FX fixes were obtained in this run. This is a weekend review of Friday's close, not live quotes."
+          "Reuters published a cautious Bitcoin outlook for 2027 on December 18. Live crypto prices, ETF flows, precise credit spreads, trailing twelve-month returns and practical cryptographic breakthroughs were not verified. New exchange-structure changes were not verified. Lack of verification does not establish absence of an event."
         ]
       }
     ],
     "market_map": [
-      "S&P 500 7,066.17 (+0.28%; week -3.16%; YTD +3.22%; 1Y +2.39%)",
-      "Nasdaq 23,587.96 (+1.09%; week -2.48%; YTD +1.49%; 1Y -0.02%)",
-      "Dow 48,993.88 (-0.31%; week -3.48%; YTD +1.94%; 1Y +0.60%)",
-      "Russell 2000 2,646.16 (-0.26%; week -4.57%; YTD +6.62%; 1Y +2.14%)"
+      "S&P 500 7,301.33 (+1.5%; week +3.3%; YTD +6.7%)",
+      "Nasdaq 24,888.18 (+1.9%; week +5.5%; YTD +7.1%)",
+      "Dow 49,574.63 (+1.2%; week +1.2%; YTD +3.1%)",
+      "Russell 2000 2,687.17 (+0.7%; week +1.5%; YTD +8.3%)"
     ],
     "catalysts": {
       "24 hours": [
-        "Weekend news and reopening liquidity"
+        "Weekend news"
       ],
       "7 days": [
-        "AI funding announcements and oil follow-through"
+        "December 23 PCE and GDP; Christmas closure"
       ],
       "30 days": [
-        "Credit spreads and capital expenditure revisions"
+        "Credit spreads and funded AI orders"
       ]
     },
     "contrarian": {
-      "consensus": "Cheaper oil and falling yields support risk assets.",
-      "why_right": "Lower input costs and discount rates can improve valuations.",
-      "why_wrong": "Both may reflect weakening demand and financing stress.",
+      "consensus": "AI rebound and tight copper imply strong demand.",
+      "why_right": "Investment can support physical consumption.",
+      "why_wrong": "Inventory rebuilding and financing costs may undermine the signal.",
       "falsifiers": [
-        "Broad participation, stable credit spreads and funded project orders."
+        "Falling regional stocks, sustained orders and stable credit spreads."
       ]
     },
-    "bottom_line": "Distinguish a lower discount rate from stronger underlying demand.",
-    "disclaimer": "Research only; partial coverage. Index closes cross-checked against AP; precise returns and attribution from a secondary source. No primary-source verification of the Fed, commodities or corporate filings in this run.",
+    "bottom_line": "Separate physical demand from financial positioning.",
+    "disclaimer": "Research only; partial coverage. Friday closes, not live prices.",
     "sources": [
       {
-        "title": "AP — Friday close",
-        "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+        "title": "AP indices",
+        "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
       },
       {
-        "title": "Portfolio Terminal — returns and attribution",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "title": "Reuters markets",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
       },
       {
-        "title": "Reuters — cross assets",
-        "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+        "title": "BEA schedule",
+        "url": "https://www.bea.gov/news/schedule"
       },
       {
-        "title": "Reuters — Fed",
-        "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+        "title": "Reuters week ahead",
+        "url": "https://www.fidelity.com/news/article/us-markets/202612180500RTRSNEWSCOMBINED_L6N47R1AL_1"
       },
       {
-        "title": "Reuters — extended trading",
-        "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/"
+        "title": "SMM copper",
+        "url": "https://news.metal.com/newscontent/UYRARRPSIFXCUFIGFFLEQVKJ27FB4IA3Q2GTY2A-smm-marco-weekly-view-persistent-rate-hike-expectations-and-rising-chinese-inventories-limit-coppers-rebound"
+      },
+      {
+        "title": "ADM metals",
+        "url": "https://www.admis.com/copper-lower-after-thursdays-gains/"
+      },
+      {
+        "title": "Reuters Bitcoin",
+        "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/"
+      },
+      {
+        "title": "AP week ahead",
+        "url": "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36"
+      },
+      {
+        "title": "AP bonds and oil",
+        "url": "https://ca.finance.yahoo.com/news/asian-benchmarks-mostly-rise-ai-061427367.html/"
       }
     ],
     "visuals": {
       "cards": [
         {
           "label": "S&P 500",
-          "value": "7,066.17",
-          "change": "+0.28%",
-          "asof": "2026-12-11",
+          "value": "7,301.33",
+          "change": "+1.5%",
+          "asof": "2026-12-18",
           "note": "Regular close"
         },
         {
           "label": "Nasdaq",
-          "value": "23,587.96",
-          "change": "+1.09%",
-          "asof": "2026-12-11",
+          "value": "24,888.18",
+          "change": "+1.9%",
+          "asof": "2026-12-18",
           "note": "Regular close"
         },
         {
           "label": "Dow",
-          "value": "48,993.88",
-          "change": "-0.31%",
-          "asof": "2026-12-11",
+          "value": "49,574.63",
+          "change": "+1.2%",
+          "asof": "2026-12-18",
           "note": "Regular close"
         },
         {
           "label": "Russell 2000",
-          "value": "2,646.16",
-          "change": "-0.26%",
-          "asof": "2026-12-11",
+          "value": "2,687.17",
+          "change": "+0.7%",
+          "asof": "2026-12-18",
           "note": "Regular close"
         }
       ],
@@ -118,31 +134,31 @@
         {
           "title": "Weekly index returns",
           "unit": "%",
-          "asof": "2026-12-11",
-          "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026",
+          "asof": "2026-12-18",
+          "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
           "items": [
             {
               "label": "S&P 500",
-              "value": -3.16,
-              "display": "-3.16%"
+              "value": 3.3,
+              "display": "+3.3%"
             },
             {
               "label": "Nasdaq",
-              "value": -2.48,
-              "display": "-2.48%"
+              "value": 5.5,
+              "display": "+5.5%"
             },
             {
               "label": "Dow",
-              "value": -3.48,
-              "display": "-3.48%"
+              "value": 1.2,
+              "display": "+1.2%"
             },
             {
               "label": "Russell 2000",
-              "value": -4.57,
-              "display": "-4.57%"
+              "value": 1.5,
+              "display": "+1.5%"
             }
           ],
-          "note": "Price returns, excluding dividends"
+          "note": "Price returns"
         }
       ]
     }
