@@ -1,5 +1,169 @@
 [
   {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "title": "מלאי הנחושת מערער את תזת המחסור — ומבחן האינפלציה בחג יקבע את עמידות התאוששות ה-AI",
+    "summary": {
+      "changed": "מלאי הנחושת בסין מתאושש; המניות בארה״ב עלו.",
+      "missed": "פרמיות אזוריות מתקיימות לצד עלייה במלאי.",
+      "watch": "PCE ותמ״ג ב-23 בדצמבר ותנאי אשראי."
+    },
+    "sections": [
+      {
+        "heading": "נחושת: המחסור האזורי אינו מחסור עולמי",
+        "paragraphs": [
+          "SMM מדווחת כי מלאי הנחושת ב-LME הגיע ב-16 בדצמבר ל-340 אלף טונות, תוספת של כ-6,000 טונות בעיקר בניו אורלינס. מלאי COMEX עמד על 817 אלף טונות קצרות. במקביל מלאי השווקים הסיניים שבמעקב SMM עלה בכ-20 אלף ל-74 אלף טונות ב-17 בדצמבר, למרות פרמיה זמנית בשנגחאי של 522 דולר לטונה. ADM דיווחה על עקום LME בקונטנגו. אלה מדדים שונים ולא ניתן לחברם ללא התאמה. התזה: מלאי מקומי וארביטראז׳ עשויים להסביר פערים יותר ממחסור גלובלי. הנתונים ממקורות ענפיים ולא אומתו ישירות בבורסות."
+        ]
+      },
+      {
+        "heading": "מבחן הריבית בחג",
+        "paragraphs": [
+          "BEA אישרה ל-23 בדצמבר בשעה 08:30 ניו יורק את פרסום PCE נובמבר ואומדן התמ״ג השלישי. סקר Reuters צופה אינפלציית ליבה שנתית 3.3%; AP מציינת צפי לתמ״ג 4.3% בקצב שנתי. Reuters מדווחת על תמחור כ-58 נ״ב הידוק ב-2027. הפתעה כלפי מעלה עלולה ללחוץ על מכפילי צמיחה. נזילות חג המולד עלולה להעצים תנודות."
+        ]
+      },
+      {
+        "heading": "התאוששות מניות מול עלות ההון",
+        "paragraphs": [
+          "בסגירת 18 בדצמבר הנאסד״ק הוביל את העליות השבועיות, בעוד מיקרון ירדה 6.2% ביום שישי למרות עקיפת תחזיות. לפי AP תשואת עשר שנים עמדה על 4.98% מול 4.99% בחמישי וברנט על כ-90 דולר. הין נסוג ל-161.68 לדולר לאחר התחזקות ל-160.75 לפי Reuters. רווחיות ספקיות AI אינה מבטיחה מימון לכל לקוחותיהן."
+        ]
+      },
+      {
+        "heading": "מכ״ם סיכונים",
+        "paragraphs": [
+          "Reuters פרסמה ב-18 בדצמבר סקירה זהירה על ביטקוין לקראת 2027. לא אומתו מחירי קריפטו חיים, זרימות ETF, מרווחי אשראי מדויקים, תשואות ל-12 חודשים או פריצת דרך מעשית בהצפנה. לא אומתו שינויים חדשים במבנה המסחר. אין להסיק מהיעדר אימות שלא התרחש אירוע."
+        ]
+      }
+    ],
+    "market_map": [
+      "S&P 500 7,301.33 (+1.5%; week +3.3%; YTD +6.7%)",
+      "Nasdaq 24,888.18 (+1.9%; week +5.5%; YTD +7.1%)",
+      "Dow 49,574.63 (+1.2%; week +1.2%; YTD +3.1%)",
+      "Russell 2000 2,687.17 (+0.7%; week +1.5%; YTD +8.3%)"
+    ],
+    "catalysts": {
+      "24 שעות": [
+        "חדשות סוף השבוע"
+      ],
+      "7 ימים": [
+        "PCE ותמ״ג ב-23 בדצמבר; סגירת חג המולד"
+      ],
+      "30 ימים": [
+        "מרווחי אשראי והזמנות AI ממומנות"
+      ]
+    },
+    "contrarian": {
+      "consensus": "התאוששות AI ונחושת יקרה מעידות על ביקוש חזק.",
+      "why_right": "השקעות עשויות לתמוך בצריכה פיזית.",
+      "why_wrong": "התאוששות מלאי ועלויות מימון עשויות לסתור את האיתות.",
+      "falsifiers": [
+        "ירידת מלאים אזוריים, הזמנות מתמשכות ומרווחי אשראי יציבים."
+      ]
+    },
+    "bottom_line": "יש להפריד ביקוש פיזי מפוזיציות פיננסיות.",
+    "disclaimer": "מחקר בלבד; כיסוי חלקי. שערי סגירת שישי ולא מחירים חיים.",
+    "sources": [
+      {
+        "title": "AP indices",
+        "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+      },
+      {
+        "title": "Reuters markets",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      },
+      {
+        "title": "BEA schedule",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "title": "Reuters week ahead",
+        "url": "https://www.fidelity.com/news/article/us-markets/202612180500RTRSNEWSCOMBINED_L6N47R1AL_1"
+      },
+      {
+        "title": "SMM copper",
+        "url": "https://news.metal.com/newscontent/UYRARRPSIFXCUFIGFFLEQVKJ27FB4IA3Q2GTY2A-smm-marco-weekly-view-persistent-rate-hike-expectations-and-rising-chinese-inventories-limit-coppers-rebound"
+      },
+      {
+        "title": "ADM metals",
+        "url": "https://www.admis.com/copper-lower-after-thursdays-gains/"
+      },
+      {
+        "title": "Reuters Bitcoin",
+        "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/"
+      },
+      {
+        "title": "AP week ahead",
+        "url": "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36"
+      },
+      {
+        "title": "AP bonds and oil",
+        "url": "https://ca.finance.yahoo.com/news/asian-benchmarks-mostly-rise-ai-061427367.html/"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "S&P 500",
+          "value": "7,301.33",
+          "change": "+1.5%",
+          "asof": "2026-12-18",
+          "note": "סגירה רגילה"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,888.18",
+          "change": "+1.9%",
+          "asof": "2026-12-18",
+          "note": "סגירה רגילה"
+        },
+        {
+          "label": "Dow",
+          "value": "49,574.63",
+          "change": "+1.2%",
+          "asof": "2026-12-18",
+          "note": "סגירה רגילה"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,687.17",
+          "change": "+0.7%",
+          "asof": "2026-12-18",
+          "note": "סגירה רגילה"
+        }
+      ],
+      "charts": [
+        {
+          "title": "תשואות מדדים שבועיות",
+          "unit": "%",
+          "asof": "2026-12-18",
+          "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": 3.3,
+              "display": "+3.3%"
+            },
+            {
+              "label": "Nasdaq",
+              "value": 5.5,
+              "display": "+5.5%"
+            },
+            {
+              "label": "Dow",
+              "value": 1.2,
+              "display": "+1.2%"
+            },
+            {
+              "label": "Russell 2000",
+              "value": 1.5,
+              "display": "+1.5%"
+            }
+          ],
+          "note": "תשואות מחיר"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-13",
     "date": "2026-12-13",
     "title": "הנפט מספק הקלה, אבל המניות הקטנות חושפות את מחיר ההון",
