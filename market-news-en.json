@@ -1,154 +1,176 @@
 [
   {
-    "id": "2026-12-21",
-    "date": "2026-12-21",
-    "title": "The holiday rally faces a three-way test: oil, export controls and stubborn rates",
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "title": "Tariff truce, material risk: the AI rally faces a 5% discount-rate test",
     "summary": {
-      "changed": "Asian equities advanced Monday while oil rose and crypto weakened.",
-      "missed": "China held rates while Japan tightened; copper and aluminum signal different physical conditions.",
-      "watch": "US inflation, proposed chip export restrictions and holiday liquidity."
+      "changed": "Trade truce extended; core inflation 3.4%.",
+      "missed": "Rare-earth risk and reciprocal AI financing.",
+      "watch": "Export rules, credit and holiday liquidity."
     },
     "sections": [
       {
-        "heading": "Asia rallies but the discount rate remains a risk",
+        "heading": "Tariff relief is not raw-material relief",
         "paragraphs": [
-          "Reuters reported Monday intraday gains of 1.5% in Nikkei and 1.9% in Korea; Brent reached $90.53 and US crude $81.74. Markets priced an 83% probability of a January Fed hike; November core PCE is forecast at 0.2% monthly and 3.4% annually, versus the 2% target. This is a forecast, not a release. Friday US gains were 1.46% S&P, 1.92% Nasdaq and 1.23% Dow according to Panin; weekly gains were 3.3% and 5.5% for S&P and Nasdaq. Higher energy and financing costs can limit multiple expansion."
+          "Reuters reports a US-China tariff truce extension through July 10, 2027. China is also considering rare-earth export restrictions in response to chip controls; implementation is not established. AP reports December 23 closing gains of 0.8% for S&P 500, 0.7% Dow, 1.1% Nasdaq and 4.4% Nvidia. The reported ten-year yield was near 5.02%; Reuters puts the dollar's year-to-date gain above 8%. Lower tariff risk does not eliminate supply or discount-rate risk."
         ]
       },
       {
-        "heading": "Policy divergence and chips",
+        "heading": "Inflation and growth",
         "paragraphs": [
-          "Reuters reported offshore USD/CNY at 6.7117 after China held rates for a nineteenth consecutive month, as expected. USD/JPY was 161.70, down 0.1% in the early quote despite Japan's recent tightening. The US House is expected to consider further export restrictions; legislation is not yet assumed enacted. The key distinction is between chip orders and legally accessible, funded customers. AP also reported Japanese defense shares gaining after a new government strategy; exact stock returns were not verified."
+          "BEA reported December 23 monthly personal income growth of 0.3%, nominal spending growth of 0.4% and a 4.2% saving rate. Reuters reports annual core inflation of 3.4%, at the upper end of the previously reported 3.3–3.4% forecast range and a three-year high. MDM reports headline inflation of 3.8% and unchanged third-quarter annualized GDP growth of 4.3%. Strong growth does not guarantee monetary easing."
         ]
       },
       {
-        "heading": "Metals: two different markets",
+        "heading": "Chips: capital returns to the ecosystem",
         "paragraphs": [
-          "Bloomberg reported Friday LME copper settlement at $11,956.50 per metric ton, down 0.4% after a 3.1% rally, nearly 20% below September's peak. Aluminum gained 0.9% to $2,730.50, with nearby spreads still indicating stress after exchange interventions. Expected Chinese copper arrivals may relieve local tightness. Neither local premiums nor futures positioning alone establish global scarcity; exchange inventories were not independently verified today."
+          "Reuters reports SK Hynix plans a $10 billion investment fund in 2027, with quarterly installments and an external manager. Targets are unspecified; this is not equipment orders or supplier revenue. Equity investment in customers may expand the ecosystem but also increase reliance on reciprocal financing."
         ]
       },
       {
-        "heading": "Crypto diverges; consumer sentiment improves",
+        "heading": "Energy and metals",
         "paragraphs": [
-          "Seoul Economic Daily cited CoinMarketCap at 08:00 Korean time Monday: Bitcoin $45,976 (-2.56% in 24h), Ethereum $1,526 (-2.41%). Christmas options expiry may amplify volatility, not determine direction. No practical cryptographic break was verified. Panin reported final Michigan sentiment 56.4 versus 55.7 preliminary and 51.5 in November; five-year inflation expectations eased from 3.3% to 3.2%. This is a secondary report, not an independently checked primary release."
+          "Reuters reported Brent $90.23 (-0.5%) and WTI $81.13 (-0.2%) at 03:30 UTC after both fell over 3% Wednesday. SMM reports overnight declines of 0.02% in LME copper and 0.15% in the active SHFE contract, with tight available supply but weak orders and year-end maintenance. Local tightness is not global scarcity; COMEX stocks and premiums were not reverified."
         ]
       },
       {
-        "heading": "Coverage limits",
+        "heading": "Technology risk and market structure",
         "paragraphs": [
-          "No fresh verified ETF flows, credit spreads, trailing twelve-month returns, exchange inventory totals, new AI mathematics breakthroughs or exchange-rule changes were obtained. Absence of verification is not evidence of absence."
+          "A December 5 joint OpenAI-Anthropic statement confirmed mathematical weaknesses in existing cryptography, saying NIST post-quantum standards are unaffected. Both are accelerating migration into the first half of 2027. The statement does not establish a practical Bitcoin break. Reuters reported December 16 a slow start to 23-hour NYSE Arca trading; overnight liquidity is not guaranteed. US equities close early today at 1 p.m. New York time and are closed tomorrow."
+        ]
+      },
+      {
+        "heading": "Research limits",
+        "paragraphs": [
+          "Current crypto prices, ETF flows, credit spreads, all three exchange inventories, trailing twelve-month returns and full sector data were not verified. This does not establish absence of events."
         ]
       }
     ],
     "market_map": [
-      "Nikkei +1.5% (21 Dec intraday)",
-      "Korea +1.9% (21 Dec intraday)",
-      "Brent $90.53 (21 Dec intraday)",
-      "BTC $45,976 (-2.56%/24h; 21 Dec)"
+      "S&P 500 +0.8% (23 Dec close)",
+      "Dow +0.7% (23 Dec close)",
+      "Nasdaq +1.1% (23 Dec close)",
+      "Nvidia +4.4% (23 Dec close)"
     ],
     "catalysts": {
       "24 hours": [
-        "Asian session and export-control headlines"
+        "Early US close; jobless claims"
       ],
       "7 days": [
-        "US PCE December 23; Christmas liquidity and crypto expiry"
+        "Holiday liquidity and export policy"
       ],
       "30 days": [
-        "Fed expectations and funded AI orders"
+        "Credit costs and funded AI demand"
       ]
     },
     "contrarian": {
-      "consensus": "Equity rebound signals renewed risk appetite.",
-      "why_right": "Better sentiment and strong earnings can sustain demand.",
-      "why_wrong": "Oil, export restrictions and high funding costs can erode margins.",
+      "consensus": "Trade relief supports equities.",
+      "why_right": "Reduced tariff uncertainty supports orders.",
+      "why_wrong": "Rare-earth restrictions and expensive capital may offset relief.",
       "falsifiers": [
-        "Lower inflation, easing oil and broad equity gains with stable credit."
+        "Stable physical premiums, falling yields and funded orders."
       ]
     },
-    "bottom_line": "Watch whether equity optimism survives inflation and financing costs.",
-    "disclaimer": "Research only; partial coverage, reported snapshots, not live prices.",
+    "bottom_line": "Watch physical supply and funding rather than tariff headlines alone.",
+    "disclaimer": "Research only; partial coverage; reported snapshots.",
     "sources": [
       {
-        "title": "Reuters Asia",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+        "title": "Reuters markets",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
       },
       {
-        "title": "Reuters FX",
-        "url": "https://in.marketscreener.com/news/dollar-retreats-from-highs-as-traders-prepare-to-stand-down-for-holidays-ce7850d2de8ff520"
-      },
-      {
-        "title": "Bloomberg metals",
-        "url": "https://www.livemint.com/market/copper-retreats-after-rally-as-demand-concerns-persist-11797801372500.html"
-      },
-      {
-        "title": "AP Asia",
-        "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
-      },
-      {
-        "title": "Crypto",
-        "url": "https://en.sedaily.com/news/2026/12/21/bitcoin-struggles-to-hold-47000-ahead-of-christmas-options"
+        "title": "AP markets",
+        "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
       },
       {
         "title": "BEA",
-        "url": "https://www.bea.gov/news/schedule"
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
       },
       {
-        "title": "Panin",
-        "url": "https://rss.panin-am.co.id/Resources/Forms/Morning%20News%202026-12-21.pdf"
+        "title": "Reuters SK Hynix",
+        "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
       },
       {
-        "title": "Reuters export controls",
-        "url": "https://ca.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5023211"
+        "title": "Reuters oil",
+        "url": "https://www.marketscreener.com/news/oil-falls-on-trump-comments-ruling-out-immediate-iran-action-ce7959dad08efe26"
+      },
+      {
+        "title": "SMM copper",
+        "url": "https://news.metal.com/newscontent/EDUF4L6ML2LO5ORHP5WMIZTZ5IKVF7DEN6VOB7A-pce-exceeds-expectations-boosting-rate-hike-expectations-overnight-copper-prices-encounter-resistance-smm-copper-morning-comment"
+      },
+      {
+        "title": "OpenAI / Anthropic",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      },
+      {
+        "title": "Reuters exchange structure",
+        "url": "https://www.reuters.com/business/round-the-clock-us-stock-trading-starts-slow-american-market-rumbles-across-asia-2026-12-16/"
+      },
+      {
+        "title": "Holiday calendar",
+        "url": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+      },
+      {
+        "title": "MDM macro",
+        "url": "https://www.naw.org/mdm/news/pce-inflation-eases-to-3-8-in-november-as-core-rate-hits-3-year-high/"
       }
     ],
     "visuals": {
       "cards": [
         {
-          "label": "Nikkei",
-          "value": "+1.5%",
-          "asof": "2026-12-21",
-          "note": "Intraday Reuters"
+          "label": "S&P 500",
+          "value": "+0.8%",
+          "asof": "2026-12-23",
+          "note": "Regular close; daily price change"
         },
         {
-          "label": "Brent",
-          "value": "$90.53",
-          "asof": "2026-12-21",
-          "note": "Intraday Reuters"
+          "label": "Dow",
+          "value": "+0.7%",
+          "asof": "2026-12-23",
+          "note": "Regular close; daily price change"
         },
         {
-          "label": "Bitcoin",
-          "value": "$45,976",
-          "change": "-2.56%",
-          "asof": "2026-12-21",
-          "note": "24h change; 08:00 KST"
+          "label": "Nasdaq",
+          "value": "+1.1%",
+          "asof": "2026-12-23",
+          "note": "Regular close; daily price change"
         },
         {
-          "label": "LME copper",
-          "value": "$11,956.50",
-          "change": "-0.4%",
-          "asof": "2026-12-18",
-          "note": "Friday settlement per metric ton"
+          "label": "Nvidia",
+          "value": "+4.4%",
+          "asof": "2026-12-23",
+          "note": "Regular close; daily price change"
         }
       ],
       "charts": [
         {
-          "title": "Friday metals returns",
+          "title": "US equity daily returns",
           "unit": "%",
-          "asof": "2026-12-18",
-          "source_url": "https://www.livemint.com/market/copper-retreats-after-rally-as-demand-concerns-persist-11797801372500.html",
+          "asof": "2026-12-23",
+          "source_url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
           "items": [
             {
-              "label": "Copper",
-              "value": -0.4,
-              "display": "-0.4%"
+              "label": "S&P 500",
+              "value": 0.8,
+              "display": "+0.8%"
             },
             {
-              "label": "Aluminum",
-              "value": 0.9,
-              "display": "+0.9%"
+              "label": "Dow",
+              "value": 0.7,
+              "display": "+0.7%"
+            },
+            {
+              "label": "Nasdaq",
+              "value": 1.1,
+              "display": "+1.1%"
+            },
+            {
+              "label": "Nvidia",
+              "value": 4.4,
+              "display": "+4.4%"
             }
           ],
-          "note": "LME settlement changes reported by Bloomberg"
+          "note": "Closing price changes"
         }
       ]
     }

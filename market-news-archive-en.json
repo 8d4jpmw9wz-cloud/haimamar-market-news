@@ -1,5 +1,159 @@
 [
   {
+    "id": "2026-12-21",
+    "date": "2026-12-21",
+    "title": "The holiday rally faces a three-way test: oil, export controls and stubborn rates",
+    "summary": {
+      "changed": "Asian equities advanced Monday while oil rose and crypto weakened.",
+      "missed": "China held rates while Japan tightened; copper and aluminum signal different physical conditions.",
+      "watch": "US inflation, proposed chip export restrictions and holiday liquidity."
+    },
+    "sections": [
+      {
+        "heading": "Asia rallies but the discount rate remains a risk",
+        "paragraphs": [
+          "Reuters reported Monday intraday gains of 1.5% in Nikkei and 1.9% in Korea; Brent reached $90.53 and US crude $81.74. Markets priced an 83% probability of a January Fed hike; November core PCE is forecast at 0.2% monthly and 3.4% annually, versus the 2% target. This is a forecast, not a release. Friday US gains were 1.46% S&P, 1.92% Nasdaq and 1.23% Dow according to Panin; weekly gains were 3.3% and 5.5% for S&P and Nasdaq. Higher energy and financing costs can limit multiple expansion."
+        ]
+      },
+      {
+        "heading": "Policy divergence and chips",
+        "paragraphs": [
+          "Reuters reported offshore USD/CNY at 6.7117 after China held rates for a nineteenth consecutive month, as expected. USD/JPY was 161.70, down 0.1% in the early quote despite Japan's recent tightening. The US House is expected to consider further export restrictions; legislation is not yet assumed enacted. The key distinction is between chip orders and legally accessible, funded customers. AP also reported Japanese defense shares gaining after a new government strategy; exact stock returns were not verified."
+        ]
+      },
+      {
+        "heading": "Metals: two different markets",
+        "paragraphs": [
+          "Bloomberg reported Friday LME copper settlement at $11,956.50 per metric ton, down 0.4% after a 3.1% rally, nearly 20% below September's peak. Aluminum gained 0.9% to $2,730.50, with nearby spreads still indicating stress after exchange interventions. Expected Chinese copper arrivals may relieve local tightness. Neither local premiums nor futures positioning alone establish global scarcity; exchange inventories were not independently verified today."
+        ]
+      },
+      {
+        "heading": "Crypto diverges; consumer sentiment improves",
+        "paragraphs": [
+          "Seoul Economic Daily cited CoinMarketCap at 08:00 Korean time Monday: Bitcoin $45,976 (-2.56% in 24h), Ethereum $1,526 (-2.41%). Christmas options expiry may amplify volatility, not determine direction. No practical cryptographic break was verified. Panin reported final Michigan sentiment 56.4 versus 55.7 preliminary and 51.5 in November; five-year inflation expectations eased from 3.3% to 3.2%. This is a secondary report, not an independently checked primary release."
+        ]
+      },
+      {
+        "heading": "Coverage limits",
+        "paragraphs": [
+          "No fresh verified ETF flows, credit spreads, trailing twelve-month returns, exchange inventory totals, new AI mathematics breakthroughs or exchange-rule changes were obtained. Absence of verification is not evidence of absence."
+        ]
+      }
+    ],
+    "market_map": [
+      "Nikkei +1.5% (21 Dec intraday)",
+      "Korea +1.9% (21 Dec intraday)",
+      "Brent $90.53 (21 Dec intraday)",
+      "BTC $45,976 (-2.56%/24h; 21 Dec)"
+    ],
+    "catalysts": {
+      "24 hours": [
+        "Asian session and export-control headlines"
+      ],
+      "7 days": [
+        "US PCE December 23; Christmas liquidity and crypto expiry"
+      ],
+      "30 days": [
+        "Fed expectations and funded AI orders"
+      ]
+    },
+    "contrarian": {
+      "consensus": "Equity rebound signals renewed risk appetite.",
+      "why_right": "Better sentiment and strong earnings can sustain demand.",
+      "why_wrong": "Oil, export restrictions and high funding costs can erode margins.",
+      "falsifiers": [
+        "Lower inflation, easing oil and broad equity gains with stable credit."
+      ]
+    },
+    "bottom_line": "Watch whether equity optimism survives inflation and financing costs.",
+    "disclaimer": "Research only; partial coverage, reported snapshots, not live prices.",
+    "sources": [
+      {
+        "title": "Reuters Asia",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+      },
+      {
+        "title": "Reuters FX",
+        "url": "https://in.marketscreener.com/news/dollar-retreats-from-highs-as-traders-prepare-to-stand-down-for-holidays-ce7850d2de8ff520"
+      },
+      {
+        "title": "Bloomberg metals",
+        "url": "https://www.livemint.com/market/copper-retreats-after-rally-as-demand-concerns-persist-11797801372500.html"
+      },
+      {
+        "title": "AP Asia",
+        "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
+      },
+      {
+        "title": "Crypto",
+        "url": "https://en.sedaily.com/news/2026/12/21/bitcoin-struggles-to-hold-47000-ahead-of-christmas-options"
+      },
+      {
+        "title": "BEA",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "title": "Panin",
+        "url": "https://rss.panin-am.co.id/Resources/Forms/Morning%20News%202026-12-21.pdf"
+      },
+      {
+        "title": "Reuters export controls",
+        "url": "https://ca.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5023211"
+      }
+    ],
+    "visuals": {
+      "cards": [
+        {
+          "label": "Nikkei",
+          "value": "+1.5%",
+          "asof": "2026-12-21",
+          "note": "Intraday Reuters"
+        },
+        {
+          "label": "Brent",
+          "value": "$90.53",
+          "asof": "2026-12-21",
+          "note": "Intraday Reuters"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$45,976",
+          "change": "-2.56%",
+          "asof": "2026-12-21",
+          "note": "24h change; 08:00 KST"
+        },
+        {
+          "label": "LME copper",
+          "value": "$11,956.50",
+          "change": "-0.4%",
+          "asof": "2026-12-18",
+          "note": "Friday settlement per metric ton"
+        }
+      ],
+      "charts": [
+        {
+          "title": "Friday metals returns",
+          "unit": "%",
+          "asof": "2026-12-18",
+          "source_url": "https://www.livemint.com/market/copper-retreats-after-rally-as-demand-concerns-persist-11797801372500.html",
+          "items": [
+            {
+              "label": "Copper",
+              "value": -0.4,
+              "display": "-0.4%"
+            },
+            {
+              "label": "Aluminum",
+              "value": 0.9,
+              "display": "+0.9%"
+            }
+          ],
+          "note": "LME settlement changes reported by Bloomberg"
+        }
+      ]
+    }
+  },
+  {
     "id": "2026-12-20",
     "date": "2026-12-20",
     "title": "Copper inventories challenge the shortage narrative as holiday inflation tests the AI rebound",
